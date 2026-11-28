@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T20:21:28.930710+00:00",
+  "updated_at": "2026-11-28T20:52:48.342530+00:00",
   "items": {
     "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193": {
       "id": "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193",
@@ -367,7 +367,7 @@
       "url": "https://warthunder.com/en/news/10344-event-testing-submarines-in-war-thunder-en",
       "title": "[Event] Testing Submarines in War Thunder! - News - War Thunder",
       "date": "26 November 2026",
-      "fingerprint": "1006170676f723ef3f052727b4c62afe7246ae548f8a85c74f976d074bbc3470",
+      "fingerprint": "b426db826fecfdbda035d0047679a031fd8babe52f9de9ef47e401e3f792cbe0",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -403,7 +403,7 @@
       "url": "https://warthunder.com/en/news/10347-development-community-update-no14-plans-and-looking-into-2027-en",
       "title": "[Development] Community Update No.14: Plans and Looking into 2027 - News - War Thunder",
       "date": "27 November 2026",
-      "fingerprint": "188ee9bedab0a7e074c1d75e76dc9cfa08d2770f1aadc18a7a945a12c7d8d24c",
+      "fingerprint": "dc21019645d1b50794b335c805fc9ff83353642b47591ebc8f04393fe35cb3b3",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -412,7 +412,7 @@
       "url": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en",
       "title": "[Development] VN20: A Big Plus! - News - War Thunder",
       "date": "27 November 2026",
-      "fingerprint": "16ab40d601999299a3f7fdd4c167095c0b19854cad45fa1b82ddc368c806a916",
+      "fingerprint": "cfa385c3bc4377ba2fc334cb98b59bb481512906ae204eb86aaef99b91870c6c",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     }
