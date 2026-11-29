@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T01:59:17.569584+00:00",
+  "updated_at": "2026-11-29T10:13:30.250742+00:00",
   "items": {
     "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193": {
       "id": "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193",
@@ -412,9 +412,18 @@
       "url": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en",
       "title": "[Development] VN20: A Big Plus! - News - War Thunder",
       "date": "27 November 2026",
-      "fingerprint": "6e15a14ed007a5fa7a1a993b87cb2105ce2c3bf9974c6b3582c45f7eac47ecd2",
+      "fingerprint": "909f4a9fd5ea804c3d9d6357e9423e6e455300d52d9aadd65f08a1929c83e863",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
+    },
+    "c48b8350cae62e64565022f6abc1173e76ccc3e7cdeadfb9db5e9b89911468c4": {
+      "id": "c48b8350cae62e64565022f6abc1173e76ccc3e7cdeadfb9db5e9b89911468c4",
+      "url": "https://warthunder.dmm.com/news/detail/16109",
+      "title": "コミュニティアップデートNo.14：今後の計画＆2027年の展望",
+      "date": "2026-11-28",
+      "fingerprint": "3036817efa562cfbd78d686336566bb3e50c673a7d3138d8427926ad3929915d",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語"
     }
   }
 }
