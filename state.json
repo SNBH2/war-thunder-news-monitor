@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T18:51:47.854930+00:00",
+  "updated_at": "2026-11-30T01:17:05.501192+00:00",
   "items": {
     "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193": {
       "id": "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193",
@@ -340,7 +340,7 @@
       "url": "https://warthunder.com/en/news/10343-event-pages-of-history-december-operation-little-saturn-en",
       "title": "[Event] Pages of History (December): Operation Little Saturn - News - War Thunder",
       "date": "25 November 2026",
-      "fingerprint": "63262ae78f34ac1d49b07f6d585a506e4c8fc2a32ca2fb27bc95d02ed6a1b46a",
+      "fingerprint": "ed1a77aecc9684b4a276cffd70a1b2689947894e6e7a442fc05f2f83fcf34dd8",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -403,7 +403,7 @@
       "url": "https://warthunder.com/en/news/10347-development-community-update-no14-plans-and-looking-into-2027-en",
       "title": "[Development] Community Update No.14: Plans and Looking into 2027 - News - War Thunder",
       "date": "27 November 2026",
-      "fingerprint": "47953984f3f54dc7a05b06ef8a4374b35ffb5ded9069a652f9cac75431781138",
+      "fingerprint": "1b376879e0f82203f4cf81ccf5185d925dc88233d8f814781b4c802658db024e",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
