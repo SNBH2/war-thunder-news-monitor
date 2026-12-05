@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T00:53:30.031260+00:00",
+  "updated_at": "2026-12-05T08:58:09.398007+00:00",
   "items": {
     "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193": {
       "id": "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193",
@@ -556,7 +556,7 @@
       "url": "https://warthunder.com/en/news/10357-development-improvements-to-tank-ammunition-loadouts-before-battle-en",
       "title": "[Development] Improvements to Tank Ammunition Loadouts Before Battle! - News - War Thunder",
       "date": "3 December 2026",
-      "fingerprint": "53ae8cf124defe6dc202a732c0b7257fb364e64d354673c55048a0a0b9e4320d",
+      "fingerprint": "ca2a897b067d3ec4ebe2da355139e3cc2064360f67e4b58ded5a8e333dd61d45",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -565,7 +565,7 @@
       "url": "https://warthunder.com/en/news/10356-market-40-new-camouflages-now-available-in-the-wtcs-trophy-vii-en",
       "title": "[Market] 40 New Camouflages Now Available in the WTCS Trophy VII! - News - War Thunder",
       "date": "3 December 2026",
-      "fingerprint": "a36e6a44d915366fbfbb47c6a38375434a4ee8dd998936e6e7906b6ef3384620",
+      "fingerprint": "c0edfd78375472eb7490c6f45a1bc35e82cb5f5d154c34a6cafecbf417e175ac",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -574,7 +574,7 @@
       "url": "https://warthunder.com/en/news/10363-video-spectre-35-update-trailer-en",
       "title": "[Video] \"Spectre 35\" Update Trailer! - News - War Thunder",
       "date": "3 December 2026",
-      "fingerprint": "a3de9ac8378ff83140163a02327d8c8efdaf715d70e500123fe16d7d54086c5f",
+      "fingerprint": "76694874281b16574bb83578b59fb291cd5795e55759aa5d145050792000f914",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -590,9 +590,9 @@
     "89595d540b3fff287f9c3a959a9626c2d5703d758ce1a3c87577a7297105dcea": {
       "id": "89595d540b3fff287f9c3a959a9626c2d5703d758ce1a3c87577a7297105dcea",
       "url": "https://warthunder.dmm.com/news/detail/16131",
-      "title": "【開始】Devサーバー開放：大型アップデート「スペクター35（Spectre 35）」",
+      "title": "【開始】Devサーバー開放：大型アップデート「スペクター35（Spectre 35）」※12月5日 10:00更新",
       "date": "2026-12-05",
-      "fingerprint": "9769d5e6d1f718fa026b89c4a2e4a688a8445cf46612c722c23f9435a969f5eb",
+      "fingerprint": "74791421e0745668fe696bc744a7a64597b3ad82913fab70313ee017235819c0",
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語"
     },
@@ -601,7 +601,7 @@
       "url": "https://warthunder.com/en/news/10364-event-submarine-testing-in-naval-enduring-confrontation-en",
       "title": "[Event] Submarine Testing in Naval Enduring Confrontation! - News - War Thunder",
       "date": "4 December 2026",
-      "fingerprint": "9fa0667d8aa93f1d5f272812c041c8cef53c9ed9501ecdf783298130503a701f",
+      "fingerprint": "ee45e89b3403155b3d4a30de8382d74c788bf52ccfc1bb4c391c3c1a52dc17b1",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -610,7 +610,7 @@
       "url": "https://warthunder.com/en/news/10361-special-85-years-since-the-soviet-counteroffensive-in-the-battle-of-moscow-en",
       "title": "[Special] 85 Years Since the Soviet Counteroffensive in the Battle of Moscow! - News - War Thunder",
       "date": "4 December 2026",
-      "fingerprint": "b60289645d4018f4cd62c006846d5261c1dc8101dbd516ef39ec021ae78a0cc7",
+      "fingerprint": "08a78d626d8e95b1d742e3d748aa396d38791ef390d3c436c976744881f1072f",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
     },
@@ -619,9 +619,36 @@
       "url": "https://warthunder.com/en/news/10360-development-f-35a-fifth-generation-en",
       "title": "[Development] F-35A: Fifth Generation - News - War Thunder",
       "date": "4 December 2026",
-      "fingerprint": "96738b63c02c4c1e7040cff53feb00a3e9efb7271b5f7312c77818c52adbefaa",
+      "fingerprint": "729b796801861f9fc5230e957bd09eea4e30a38f1c4bbe944b458c99c7ad1210",
       "site": "War Thunder English Official",
       "language": "ENGLISH"
+    },
+    "091eb77dcd6d56d4965e2cd0fb32e0f89de7e8aeb166c7ce402a2c91bc8aa046": {
+      "id": "091eb77dcd6d56d4965e2cd0fb32e0f89de7e8aeb166c7ce402a2c91bc8aa046",
+      "url": "https://warthunder.dmm.com/news/detail/16132",
+      "title": "モスクワ反攻85周年記念：プレイヤーアイコン",
+      "date": "2026-12-05",
+      "fingerprint": "7ef4ccd32aa3311a05b9784fd24a759247d98c8b0a6c3ce193e4cbf0975462f7",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語"
+    },
+    "bf6cca029eb46bf6886d97bf786f19dbcf1b8bc55177b907acbfb8ef63ff45f3": {
+      "id": "bf6cca029eb46bf6886d97bf786f19dbcf1b8bc55177b907acbfb8ef63ff45f3",
+      "url": "https://warthunder.dmm.com/news/detail/16134",
+      "title": "『War Thunder』：潜水艦テスト（海戦ECモード）",
+      "date": "2026-12-05",
+      "fingerprint": "d9653665e7db4987d370c76c198944e9c45d5bd528b8f4dd922f4666b0cbecf6",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語"
+    },
+    "d3c847756068998a508a583c566625b1e62199b4cb88a1f24bc0c9ad77f19245": {
+      "id": "d3c847756068998a508a583c566625b1e62199b4cb88a1f24bc0c9ad77f19245",
+      "url": "https://warthunder.dmm.com/news/detail/16136",
+      "title": "アップデート 2.61.0.63",
+      "date": "2026-12-05",
+      "fingerprint": "a9c06abf9747db137ce9ce1e3c9150b6ad211a5c6b71b62146f5a1c243b56c44",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語"
     }
   }
 }
