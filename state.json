@@ -1,0 +1,366 @@
+{
+  "version": 3,
+  "updated_at": "2026-12-06T08:30:07.989065+00:00",
+  "items": {
+    "dmm:16102": {
+      "id": "dmm:16102",
+      "num": 16102,
+      "url": "https://warthunder.dmm.com/news/detail/16102",
+      "title": "アップデート 2.61.0.37 航空機・カスタムバトルレーティングのシステムにおいて、バトルにロードした後、意図した一連の操作を実行することで高BR（バトルレーティング）の武装が使用可能となるグリッチを修正しまし... パッチノート 2026-11-24 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271373+00:00"
+    },
+    "dmm:16103": {
+      "id": "dmm:16103",
+      "num": 16103,
+      "url": "https://warthunder.dmm.com/news/detail/16103",
+      "title": "歴史の1ページ（12月） 今月の歴史の1ページでは、パプアニューギニア、北アフリカ、長沙、スターリングラードなど、さまざまな戦場で起こった出来事の渦中に身を置くことになります。これらの歴史的な戦いで使用され... イベント 2026-11-26 10:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271398+00:00"
+    },
+    "dmm:16104": {
+      "id": "dmm:16104",
+      "num": 16104,
+      "url": "https://warthunder.dmm.com/news/detail/16104",
+      "title": "アップデート 2.61.0.42 航空機・PBY-5A カタリナ：350ポンド AN-MK44爆雷を追加しました。・He 111 H-16：250kg SC250 J/A爆雷を追加しました。・落下する爆弾を追跡する... パッチノート 2026-11-26 10:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271406+00:00"
+    },
+    "dmm:16105": {
+      "id": "dmm:16105",
+      "num": 16105,
+      "url": "https://warthunder.dmm.com/news/detail/16105",
+      "title": "『War Thunder』：潜水艦テスト 司令官諸君！ドイツ海軍とアメリカ海軍の潜水艦が指揮下に置かれました。『War Thunder』待望の新艦種のテストに参加し、ユニークな体験をお楽しみください。総員、戦闘配置！11月... イベント 2026-11-27 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271425+00:00"
+    },
+    "dmm:16108": {
+      "id": "dmm:16108",
+      "num": 16108,
+      "url": "https://warthunder.dmm.com/news/detail/16108",
+      "title": "『War Thunder』ブラックフライデーセール（12/1更新） ブラックフライデーセール専用の特別バンドルと単品パックを割引価格で提供いたします！ 11月27日（金）20：00（JST）から12月4日（金）20：00（J... セール 2026-11-27 20:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271431+00:00"
+    },
+    "dmm:16109": {
+      "id": "dmm:16109",
+      "num": 16109,
+      "url": "https://warthunder.dmm.com/news/detail/16109",
+      "title": "コミュニティアップデートNo.14：今後の計画＆2027年の展望 どうも皆さん！今回は2026年最後となるコミュニティアップデートをお届けします。免責事項：開発ブログ、Devサーバー、正式リリースなどに先んじて、開発中の情報を共有できることを嬉し... 開発者ブログ 2026-11-28 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271436+00:00"
+    },
+    "dmm:16110": {
+      "id": "dmm:16110",
+      "num": 16110,
+      "url": "https://warthunder.dmm.com/news/detail/16110",
+      "title": "VN20：大きなプラス！ ゲーム内で最大かつ最重量と言える中国のIFV（Infantry Fighting Vehicle：歩兵戦闘車）VN20を紹介します！VN20 軽戦車 中国 ランクVII特徴：・10... 解説 2026-11-28 09:30",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271442+00:00"
+    },
+    "dmm:16113": {
+      "id": "dmm:16113",
+      "num": 16113,
+      "url": "https://warthunder.dmm.com/news/detail/16113",
+      "title": "陸イベント「ドラゴンタンク（Dragon Tank）」：T-34-85 (TPO-50) 1950年代、伝説的なT-34-85は多くの国の軍隊で運用され、強力な戦力であり続けましたが、設計者たちはその戦闘能力を拡張する方法を模索し続けていました。中国では、実績のある85... イベント 2026-12-01 09:30",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271447+00:00"
+    },
+    "dmm:16114": {
+      "id": "dmm:16114",
+      "num": 16114,
+      "url": "https://warthunder.dmm.com/news/detail/16114",
+      "title": "聖アンドリューの日：デカール ご機嫌いかがですか？スコットランドでは、毎年11月30日に聖アンドリューの日をお祝いします！この日を祝して、デカール「聖アンデレ十字（Scottish Saltire）」の復刻と、... イベント 2026-12-01 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271452+00:00"
+    },
+    "dmm:16120": {
+      "id": "dmm:16120",
+      "num": 16120,
+      "url": "https://warthunder.dmm.com/news/detail/16120",
+      "title": "アップデート 2.61.0.55 航空機・発射の瞬間、ミサイルが航空機の後方に出現する可能性があった不具合を修正しました。地上車両・障害物に密着した状態で発射した場合、砲身発射型のATGM（対戦車誘導ミサイル）が障... パッチノート 2026-12-02 10:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271457+00:00"
+    },
+    "dmm:16123": {
+      "id": "dmm:16123",
+      "num": 16123,
+      "url": "https://warthunder.dmm.com/news/detail/16123",
+      "title": "WTCS 2026シーズンチームパック販売 2026シーズンが幕を閉じようとしています！熱狂と激しい競争、そして忘れられない瞬間に満ちたシーズンを経て、8つのチームがその実力を証明し、グランドファイナルへの出場権を獲得し... セール 2026-12-03 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271462+00:00"
+    },
+    "dmm:16125": {
+      "id": "dmm:16125",
+      "num": 16125,
+      "url": "https://warthunder.dmm.com/news/detail/16125",
+      "title": "陸イベント：T-34-85 (TPO-50) 2026年冬季陸上作戦「ドラゴンタンク（Dragon Tank）」のメイン報酬兵器は、砲塔に火炎放射器を搭載した中国のT-34-85中戦車です！T-34-85 (TPO-50) 中... 解説 2026-12-03 09:30",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271468+00:00"
+    },
+    "dmm:16126": {
+      "id": "dmm:16126",
+      "num": 16126,
+      "url": "https://warthunder.dmm.com/news/detail/16126",
+      "title": "NEW 【事前予約特典付き】ミラージュ2000-9EAD 2026年12月3日（木）よりフランスが生み出したミラージュ2000-9EADの事前予約購入受付を開始します！プレオーダー：ミラージュ2000-9EAD パック本パックの内容：－ ... セール 2026-12-03 20:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271473+00:00"
+    },
+    "dmm:16127": {
+      "id": "dmm:16127",
+      "num": 16127,
+      "url": "https://warthunder.dmm.com/news/detail/16127",
+      "title": "NEW 次期大型アップデート「スペクター35（Spectre 35）」：トレイラー 次期大型アップデート「スペクター35（Spectre 35）」を紹介します！ The War Thunder Team メディア/アート 2026-12-04 06:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271479+00:00"
+    },
+    "dmm:16131": {
+      "id": "dmm:16131",
+      "num": 16131,
+      "url": "https://warthunder.dmm.com/news/detail/16131",
+      "title": "NEW 【開始】Devサーバー開放：大型アップデート「スペクター35（Spectre 35）」※12月5日 10:00更新 次期大型アップデート「スペクター35（Spectre 35）」のDevサーバーをプレイヤーの皆さまがアクセスできるように開放！ 12月5日（土）～ 12月11日（金）16... お知らせ 2026-12-05 02:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271485+00:00"
+    },
+    "dmm:16132": {
+      "id": "dmm:16132",
+      "num": 16132,
+      "url": "https://warthunder.dmm.com/news/detail/16132",
+      "title": "NEW モスクワ反攻85周年記念：プレイヤーアイコン 1941年12月5日は、第二次世界大戦の歴史における転換点となりました。モスクワ近郊でのドイツ軍の進撃は阻止され、ソ連は反攻を開始しました。赤軍はドイツ国防軍に初の戦略的敗北を与え... イベント 2026-12-05 09:00",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271490+00:00"
+    },
+    "dmm:16134": {
+      "id": "dmm:16134",
+      "num": 16134,
+      "url": "https://warthunder.dmm.com/news/detail/16134",
+      "title": "NEW 『War Thunder』：潜水艦テスト（海戦ECモード） 司令官諸君！ご要望にお応えし、海戦「永久対立（Enduring Confrontation）」における輸送船団と交戦するため、潜水艦が派遣されます！ 12月4日（金）18：00（J... イベント 2026-12-05 09:30",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271496+00:00"
+    },
+    "dmm:16136": {
+      "id": "dmm:16136",
+      "num": 16136,
+      "url": "https://warthunder.dmm.com/news/detail/16136",
+      "title": "NEW アップデート 2.61.0.63 艦艇・爆雷のサイズに関するパラメーターを修正しました。これにより、沈降速度がより速くなりました。・史実においてソナーを搭載していたすべての艦艇に、ソナーを追加しました。潜水艦テスト... パッチノート 2026-12-05 10:30",
+      "date": "",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-06T08:30:07.271501+00:00"
+    },
+    "en:10323": {
+      "id": "en:10323",
+      "num": 10323,
+      "url": "https://warthunder.com/en/news/10323-meet-the-eagles-shadow-major-update-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.988994+00:00"
+    },
+    "en:10344": {
+      "id": "en:10344",
+      "num": 10344,
+      "url": "https://warthunder.com/en/news/10344-event-testing-submarines-in-war-thunder-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989012+00:00"
+    },
+    "en:10345": {
+      "id": "en:10345",
+      "num": 10345,
+      "url": "https://warthunder.com/en/news/10345-shop-its-time-for-black-friday-in-war-thunder-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989015+00:00"
+    },
+    "en:10346": {
+      "id": "en:10346",
+      "num": 10346,
+      "url": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989018+00:00"
+    },
+    "en:10347": {
+      "id": "en:10347",
+      "num": 10347,
+      "url": "https://warthunder.com/en/news/10347-development-community-update-no14-plans-and-looking-into-2027-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989021+00:00"
+    },
+    "en:10349": {
+      "id": "en:10349",
+      "num": 10349,
+      "url": "https://warthunder.com/en/news/10349-development-uss-juneau-claa-119-anti-air-avenger-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989023+00:00"
+    },
+    "en:10350": {
+      "id": "en:10350",
+      "num": 10350,
+      "url": "https://warthunder.com/en/news/10350-event-three-decals-for-st-andrews-day-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989026+00:00"
+    },
+    "en:10351": {
+      "id": "en:10351",
+      "num": 10351,
+      "url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989028+00:00"
+    },
+    "en:10352": {
+      "id": "en:10352",
+      "num": 10352,
+      "url": "https://warthunder.com/en/news/10352-development-work-in-progress-leopard-a3a1-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989030+00:00"
+    },
+    "en:10353": {
+      "id": "en:10353",
+      "num": 10353,
+      "url": "https://warthunder.com/en/news/10353-shop-esports-the-2026-season-team-packs-are-here-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989033+00:00"
+    },
+    "en:10354": {
+      "id": "en:10354",
+      "num": 10354,
+      "url": "https://warthunder.com/en/news/10354-development-dragon-tank-t-34-85-tpo-50-flames-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989038+00:00"
+    },
+    "en:10355": {
+      "id": "en:10355",
+      "num": 10355,
+      "url": "https://warthunder.com/en/news/10355-development-pre-order-mirage-2000-9ead-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989041+00:00"
+    },
+    "en:10356": {
+      "id": "en:10356",
+      "num": 10356,
+      "url": "https://warthunder.com/en/news/10356-market-40-new-camouflages-now-available-in-the-wtcs-trophy-vii-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989043+00:00"
+    },
+    "en:10357": {
+      "id": "en:10357",
+      "num": 10357,
+      "url": "https://warthunder.com/en/news/10357-development-improvements-to-tank-ammunition-loadouts-before-battle-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989046+00:00"
+    },
+    "en:10360": {
+      "id": "en:10360",
+      "num": 10360,
+      "url": "https://warthunder.com/en/news/10360-development-f-35a-fifth-generation-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989050+00:00"
+    },
+    "en:10361": {
+      "id": "en:10361",
+      "num": 10361,
+      "url": "https://warthunder.com/en/news/10361-special-85-years-since-the-soviet-counteroffensive-in-the-battle-of-moscow-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989055+00:00"
+    },
+    "en:10363": {
+      "id": "en:10363",
+      "num": 10363,
+      "url": "https://warthunder.com/en/news/10363-video-spectre-35-update-trailer-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989057+00:00"
+    },
+    "en:10364": {
+      "id": "en:10364",
+      "num": 10364,
+      "url": "https://warthunder.com/en/news/10364-event-submarine-testing-in-naval-enduring-confrontation-en",
+      "title": "新しい記事を検出しました",
+      "date": "",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-06T08:30:07.989059+00:00"
+    }
+  }
+}
