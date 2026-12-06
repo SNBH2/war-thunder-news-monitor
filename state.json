@@ -1,654 +1,726 @@
 {
-  "version": 2,
-  "updated_at": "2026-12-06T07:19:09.112402+00:00",
+  "version": 3,
+  "updated_at": "2026-12-06T08:19:14.377113+00:00",
   "items": {
-    "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193": {
-      "id": "8afc1c41c0f6cf671f6683229871684f8609e7a5b3d349c0b3afd70f39357193",
+    "dmm:16070": {
+      "id": "dmm:16070",
+      "num": 16070,
       "url": "https://warthunder.dmm.com/news/detail/16070",
       "title": "ポーランド独立記念日：ラノフスキのP-47M-1-RE＆デカールトロフィー",
       "date": "2026-11-12",
-      "fingerprint": "421ad410fe9698acf54415533350cd98f83cb422066ca10760a6a8a9493f083e",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "923279e179cf4fcbf90ce4ee874616eec8b3d976e468f4a6c346672255b56f9b": {
-      "id": "923279e179cf4fcbf90ce4ee874616eec8b3d976e468f4a6c346672255b56f9b",
+    "dmm:16072": {
+      "id": "dmm:16072",
+      "num": 16072,
       "url": "https://warthunder.dmm.com/news/detail/16072",
       "title": "休戦記念日：戦没者を偲んで",
       "date": "2026-11-12",
-      "fingerprint": "44a02e99393fd7bc18885acd6eafd82fda85be0ed84650faf813603d9015570a",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "ef8d04f51e27868ffc857aa2632bfa47bb09f4dac96a1e70dbb72d13dc2f35a3": {
-      "id": "ef8d04f51e27868ffc857aa2632bfa47bb09f4dac96a1e70dbb72d13dc2f35a3",
+    "dmm:16073": {
+      "id": "dmm:16073",
+      "num": 16073,
       "url": "https://warthunder.dmm.com/news/detail/16073",
       "title": "ドイツ連邦軍の日：Pz.Sfl.Ic・IV号戦車/70（A）＆デカールトロフィー",
       "date": "2026-11-13",
-      "fingerprint": "d0234d7e864fdac5c688e367e1577c77d585b7e0d7f3bff07ccb63fd6030413f",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "b10469d61ae1cd68e00c999ccd93565cee3596686361f8de18949fd484ec57ac": {
-      "id": "b10469d61ae1cd68e00c999ccd93565cee3596686361f8de18949fd484ec57ac",
+    "dmm:16076": {
+      "id": "dmm:16076",
+      "num": 16076,
       "url": "https://warthunder.dmm.com/news/detail/16076",
       "title": "月間デカール（11月）",
       "date": "2026-11-13",
-      "fingerprint": "7a87bf797ea40d9768e555289539b8b93ce6ce7e135536a2df2d546598819c63",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "e9d02664cb92486fe8047265c5183f77b41e6b052c39ec2287542dcc3a84fb29": {
-      "id": "e9d02664cb92486fe8047265c5183f77b41e6b052c39ec2287542dcc3a84fb29",
+    "dmm:16074": {
+      "id": "dmm:16074",
+      "num": 16074,
       "url": "https://warthunder.dmm.com/news/detail/16074",
       "title": "フェアプレイ：2026年11月",
       "date": "2026年11月 20",
-      "fingerprint": "d26e8c11b282edab20d36b826d7d805ceb8aa6f9c53827fab3ad455ca9397c1e",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "6502b3ffa5c844567d75255b50f189bba4caa0a9fd5533d9864d2d3cbf15d6a9": {
-      "id": "6502b3ffa5c844567d75255b50f189bba4caa0a9fd5533d9864d2d3cbf15d6a9",
+    "dmm:16075": {
+      "id": "dmm:16075",
+      "num": 16075,
       "url": "https://warthunder.dmm.com/news/detail/16075",
       "title": "【結果発表】WTCSプロリーグ2026：グランドファイナル優勝チーム「AVReS」",
       "date": "2026-11-13",
-      "fingerprint": "5a2a076c2f5a18a7bcf22baed47c0086289cb00469a8829c400a50c00e11b0e9",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "b03f630a70deefa59485c5ce2e4b80944ecbdcafd39abea9a5839b930d48e2a1": {
-      "id": "b03f630a70deefa59485c5ce2e4b80944ecbdcafd39abea9a5839b930d48e2a1",
+    "dmm:16077": {
+      "id": "dmm:16077",
+      "num": 16077,
       "url": "https://warthunder.dmm.com/news/detail/16077",
       "title": "アップデート 2.61.0.13",
       "date": "2026-11-13",
-      "fingerprint": "5ab8ace61e501b5fd191222de02c6040d968999d0a4207388ca114842b923d74",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "46e42a7eb13ab11e613f301c85f9c614dda8ba659d2b11d8b89c9bdd5f28290a": {
-      "id": "46e42a7eb13ab11e613f301c85f9c614dda8ba659d2b11d8b89c9bdd5f28290a",
+    "dmm:16078": {
+      "id": "dmm:16078",
+      "num": 16078,
       "url": "https://warthunder.dmm.com/news/detail/16078",
       "title": "アップデート 2.61.0.17",
       "date": "2026-11-14",
-      "fingerprint": "d61425c571ac73c8e672ac75cc291852cf60253216866223d0f9b6eab7501ef2",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "df631589a9c469b820810bd7f63b73c927795541274ff0b9e0ac871343ff187b": {
-      "id": "df631589a9c469b820810bd7f63b73c927795541274ff0b9e0ac871343ff187b",
+    "dmm:16083": {
+      "id": "dmm:16083",
+      "num": 16083,
       "url": "https://warthunder.dmm.com/news/detail/16083",
       "title": "海イベント「コースタルディフェンダー（Coastal Defender）」：PCE-842",
       "date": "2026-11-17",
-      "fingerprint": "76fdd67b3d932d1b5c791ecc2aa0394c2999aba667641b3b51933961581ef9b1",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "37a121a5d7c63a39ad0765e29f3275129b9fd8c3cc996bd3c8f29d37f9dfd357": {
-      "id": "37a121a5d7c63a39ad0765e29f3275129b9fd8c3cc996bd3c8f29d37f9dfd357",
+    "dmm:16084": {
+      "id": "dmm:16084",
+      "num": 16084,
       "url": "https://warthunder.dmm.com/news/detail/16084",
       "title": "アップデート 2.61.0.20",
       "date": "2026-11-17",
-      "fingerprint": "b29829007ea2d1a47f87baf52ad7e7cf322bcc48a5abdd1c8d0a20e7c73f1622",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "c84d7292e90869c8ef0e960a56d1ea6ab95c2bb9b0d35d2829d7b41e7e034413": {
-      "id": "c84d7292e90869c8ef0e960a56d1ea6ab95c2bb9b0d35d2829d7b41e7e034413",
+    "dmm:16086": {
+      "id": "dmm:16086",
+      "num": 16086,
       "url": "https://warthunder.dmm.com/news/detail/16086",
       "title": "【完了】11月17日（火）サーバーメンテナンスのお知らせ",
       "date": "2026-11-17",
-      "fingerprint": "9e8def4ec9fa353946fdbc33a567aa40b153661e95b231395c8b191536bc6336",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "8faafe5242f09f2ac28027d217d647c8ea6d32e6d380c0cb009c95751f811f86": {
-      "id": "8faafe5242f09f2ac28027d217d647c8ea6d32e6d380c0cb009c95751f811f86",
+    "dmm:16089": {
+      "id": "dmm:16089",
+      "num": 16089,
       "url": "https://warthunder.dmm.com/news/detail/16089",
       "title": "アップデート 2.61.0.24",
       "date": "2026-11-18",
-      "fingerprint": "d099ba01f3059d0f1dfc15836657f6b473c8a3d364da1dc296d6d69fad35e788",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "f2d5dbb3155252313271f154be521e7da11a84f133328d01ed57247c92c31352": {
-      "id": "f2d5dbb3155252313271f154be521e7da11a84f133328d01ed57247c92c31352",
+    "dmm:16092": {
+      "id": "dmm:16092",
+      "num": 16092,
       "url": "https://warthunder.dmm.com/news/detail/16092",
       "title": "プレゼント企画「イーグルズシャドウ（Eagle's Shadow）」",
       "date": "2026-11-19",
-      "fingerprint": "4d8e69dc1f46ca9921be87e4c840686437cb6aa797e0d1ef9e56f1e86fba39f9",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "0f5e61202971b3ad78bd345a01ab08702d6f3012ab7425d9127c7f82c7690652": {
-      "id": "0f5e61202971b3ad78bd345a01ab08702d6f3012ab7425d9127c7f82c7690652",
+    "dmm:16090": {
+      "id": "dmm:16090",
+      "num": 16090,
       "url": "https://warthunder.dmm.com/news/detail/16090",
       "title": "海イベント：PCE-842",
       "date": "2026-11-19",
-      "fingerprint": "8692752188b9f27027ac9d0d00a995f2a86298c0a9cc18d70f31262c77c358bf",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "15f3cdb2610f6b2c492de2ffedb73404b6d561f1debae4d78c803beb3e7e79b3": {
-      "id": "15f3cdb2610f6b2c492de2ffedb73404b6d561f1debae4d78c803beb3e7e79b3",
+    "dmm:16091": {
+      "id": "dmm:16091",
+      "num": 16091,
       "url": "https://warthunder.dmm.com/news/detail/16091",
       "title": "アップデート 2.61.0.26",
       "date": "2026-11-19",
-      "fingerprint": "e1d0c6684c5186c85a38d41e3ba1f531fac14297c602c623c5ac929f92c7fbbe",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "f1451bc4f23c23ab256e0cf6fc7765a78f9923e676425d7314cd3cf479e63d61": {
-      "id": "f1451bc4f23c23ab256e0cf6fc7765a78f9923e676425d7314cd3cf479e63d61",
+    "dmm:16095": {
+      "id": "dmm:16095",
+      "num": 16095,
       "url": "https://warthunder.dmm.com/news/detail/16095",
       "title": "サーバーアップデート 19.11.2026",
       "date": "2026-11-20",
-      "fingerprint": "5f4746201b0fd29a06f4b20fa4d9b1bccac18fdbac5d152efdd1acc1cd853d05",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "27521ecf232503e31c6bb8f968e989686cc1bbf30cb716c8fc3216e5f8d56303": {
-      "id": "27521ecf232503e31c6bb8f968e989686cc1bbf30cb716c8fc3216e5f8d56303",
+    "dmm:16098": {
+      "id": "dmm:16098",
+      "num": 16098,
       "url": "https://warthunder.dmm.com/news/detail/16098",
       "title": "F-5A-21国際戦闘機コンペティション勝利記念：NF-5A",
       "date": "2026-11-21",
-      "fingerprint": "e30f77276cd023640c5b39b73828a21788d812515df74abb9c4961fdb3de8719",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "194d01c536322eb86ba07f85056aab27e85b64edbcc1f58463b4658e93955443": {
-      "id": "194d01c536322eb86ba07f85056aab27e85b64edbcc1f58463b4658e93955443",
+    "dmm:16099": {
+      "id": "dmm:16099",
+      "num": 16099,
       "url": "https://warthunder.dmm.com/news/detail/16099",
       "title": "アップデート 2.61.0.33",
       "date": "2026-11-21",
-      "fingerprint": "8eb4c184b3c3f09b2149141f80605c940ec5642dd61295d99f63a46bace37b6c",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "f18ade15330517cff29de9ae57fa0397000dbed01b893651a69d6eea70a84a43": {
-      "id": "f18ade15330517cff29de9ae57fa0397000dbed01b893651a69d6eea70a84a43",
+    "en:10320": {
+      "id": "en:10320",
+      "num": 10320,
       "url": "https://warthunder.com/en/news/10320-development-h-39-the-ephemeral-giant-en",
-      "title": "[Development] H-39: The Ephemeral Giant - News - War Thunder",
+      "title": "[Development] H-39: The Ephemeral Giant",
       "date": "10 November 2026",
-      "fingerprint": "81e61c67cb86e464f03ff051a6bc8f8f0b0ce61a080bc2273367de83a02f5467",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "182bbee3a81dfbec336cf357f0d69f10820a167d8b4fb1108839a2f5c37d4a2c": {
-      "id": "182bbee3a81dfbec336cf357f0d69f10820a167d8b4fb1108839a2f5c37d4a2c",
+    "en:10322": {
+      "id": "en:10322",
+      "num": 10322,
       "url": "https://warthunder.com/en/news/10322-special-a-decal-marking-the-anniversary-of-the-founding-of-the-royal-norwegian-air-force-en",
-      "title": "[Special] A Decal Marking the Anniversary of the Founding of the Royal Norwegian Air Force! - News - War Thunder",
+      "title": "[Special] A Decal Marking the Anniversary of the Founding of the Royal Norwegian Air Force!",
       "date": "10 November 2026",
-      "fingerprint": "523c8ce1f55d779dae0be191c529d5360d06a098f6f99fc581fb3f6a2571d8d3",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "79a8e604de088c7cec35066a0da5299937eb92122ada60ea07a9fcf6ffd9a315": {
-      "id": "79a8e604de088c7cec35066a0da5299937eb92122ada60ea07a9fcf6ffd9a315",
+    "en:10328": {
+      "id": "en:10328",
+      "num": 10328,
       "url": "https://warthunder.com/en/news/10328-special-a-decal-trophy-for-chinese-air-force-day-en",
-      "title": "[Special] A Decal Trophy for Chinese Air Force Day! - News - War Thunder",
+      "title": "[Special] A Decal Trophy for Chinese Air Force Day!",
       "date": "11 November 2026",
-      "fingerprint": "8fba7b4270631cec45929e937fd9aef735dde9ae907234e14a3605ec0fa07037",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "03b6ce9a2eb729833d9eecced1573bc1c8a69e0d7d29b41808601ece78434285": {
-      "id": "03b6ce9a2eb729833d9eecced1573bc1c8a69e0d7d29b41808601ece78434285",
+    "en:10325": {
+      "id": "en:10325",
+      "num": 10325,
       "url": "https://warthunder.com/en/news/10325-special-a-decal-trophy-and-lanovskis-p-47m-1-re-thunderbolt-for-polands-national-independence-day-en",
-      "title": "[Special] A Decal Trophy and Lanovski’s P-47M-1-RE Thunderbolt for Poland’s National Independence Day! - News - War Thunder",
+      "title": "[Special] A Decal Trophy and Lanovski’s P-47M-1-RE Thunderbolt for Poland’s National Independence Day!",
       "date": "11 November 2026",
-      "fingerprint": "85122b8f88eb718c6dbd26f47fdbe0eeff4768d99f8f8808c3ae8ca610c40dcc",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "0e7ab4bc33c17a050a1e20f4253f29c2b18254be2bd04f4857d52a975e448891": {
-      "id": "0e7ab4bc33c17a050a1e20f4253f29c2b18254be2bd04f4857d52a975e448891",
+    "en:10327": {
+      "id": "en:10327",
+      "num": 10327,
       "url": "https://warthunder.com/en/news/10327-development-eagles-shadow-new-rendering-part-2-en",
-      "title": "[Development] Eagle’s Shadow: New Rendering! Part 2 - News - War Thunder",
+      "title": "[Development] Eagle’s Shadow: New Rendering! Part 2",
       "date": "11 November 2026",
-      "fingerprint": "6771bc445a849cf0f4bb6c43e02a1471333f03f9f3c4c96da7f3e757dec8d751",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "676a4dc66c2d558faf0bbfccb914ef671d781d0f58afd8604fc4f7bbcca08fe0": {
-      "id": "676a4dc66c2d558faf0bbfccb914ef671d781d0f58afd8604fc4f7bbcca08fe0",
+    "en:10329": {
+      "id": "en:10329",
+      "num": 10329,
       "url": "https://warthunder.com/en/news/10329-shop-special-a-decal-trophy-and-discounts-for-bundeswehr-foundation-day-en",
-      "title": "[Shop] [Special] A Decal Trophy and Discounts for Bundeswehr Foundation Day! - News - War Thunder",
+      "title": "[Shop] [Special] A Decal Trophy and Discounts for Bundeswehr Foundation Day!",
       "date": "12 November 2026",
-      "fingerprint": "f373821dbe9351b935abc77d5eced0abc6a9c1b7727447d251d93eedaea17e31",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "f4940a12e91c46e816ad248589a02812f845970a1ab7c42e1fa5cb48e0fe746d": {
-      "id": "f4940a12e91c46e816ad248589a02812f845970a1ab7c42e1fa5cb48e0fe746d",
+    "en:10330": {
+      "id": "en:10330",
+      "num": 10330,
       "url": "https://warthunder.com/en/news/10330-decals-monthly-decals-for-november-en",
-      "title": "[Decals] Monthly Decals for November! - News - War Thunder",
+      "title": "[Decals] Monthly Decals for November!",
       "date": "12 November 2026",
-      "fingerprint": "938bef1a892ad65681a1095121e300ebc41aff52a8546c02cafdd2fae1b14993",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "79100407d5ff92319d1e86317d3dc126921494406a9386b701853a6fe9225b3c": {
-      "id": "79100407d5ff92319d1e86317d3dc126921494406a9386b701853a6fe9225b3c",
+    "en:10332": {
+      "id": "en:10332",
+      "num": 10332,
       "url": "https://warthunder.com/en/news/10332-development-nuclear-escalation-new-models-for-ai-vehicles-en",
-      "title": "[Development] Nuclear Escalation: New Models For AI Vehicles - News - War Thunder",
+      "title": "[Development] Nuclear Escalation: New Models For AI Vehicles",
       "date": "12 November 2026",
-      "fingerprint": "666002e8592d400bcebab6779260776fe448c5daacd055cd2b188b909d30dadb",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "eda2db623cfb6e6071271603baa93e3aee7af81cf171ff0490ea45737f7b07b8": {
-      "id": "eda2db623cfb6e6071271603baa93e3aee7af81cf171ff0490ea45737f7b07b8",
+    "en:10333": {
+      "id": "en:10333",
+      "num": 10333,
       "url": "https://warthunder.com/en/news/10333-fair-play-fair-play-november-2026-en",
-      "title": "[Fair Play] Fair Play: November 2026 - News - War Thunder",
+      "title": "[Fair Play] Fair Play: November 2026",
       "date": "12 November 2026",
-      "fingerprint": "59c62b6c80584f332ec84cc3044ee15ab8845f7543f1d76c1037fe936503dbf0",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "bb6da45169935afe3a27b894d08eaf42921fc3d3e833e6720f2e503fb78bab87": {
-      "id": "bb6da45169935afe3a27b894d08eaf42921fc3d3e833e6720f2e503fb78bab87",
+    "en:10331": {
+      "id": "en:10331",
+      "num": 10331,
       "url": "https://warthunder.com/en/news/10331-esports-avres-crowned-2026-wtcs-champions-the-grand-finals-are-over-en",
-      "title": "[Esports] AVReS Crowned 2026 WTCS Champions: The Grand Finals Are Over! - News - War Thunder",
+      "title": "[Esports] AVReS Crowned 2026 WTCS Champions: The Grand Finals Are Over!",
       "date": "12 November 2026",
-      "fingerprint": "137eb9b7bef944a46fbe02f6599f11acae452e6aada8a751a3939b25279bc307",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "06f7a48cea737cb1d204a373bb0541018dd36aab2925fe34619fad1f0d8b13da": {
-      "id": "06f7a48cea737cb1d204a373bb0541018dd36aab2925fe34619fad1f0d8b13da",
+    "en:10334": {
+      "id": "en:10334",
+      "num": 10334,
       "url": "https://warthunder.com/en/news/10334-market-40-new-user-created-camouflages-in-the-eagles-shadow-trophy-en",
-      "title": "[Market] 40 New User-Created Camouflages in the Eagle’s Shadow Trophy! - News - War Thunder",
+      "title": "[Market] 40 New User-Created Camouflages in the Eagle’s Shadow Trophy!",
       "date": "13 November 2026",
-      "fingerprint": "48356a776d8ab28febcc957beef5b82276e3b85076a2b3dc1bca5aef440dea67",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "f9133b19ed01387b0069a91823f6fdeb97e221f9bd67c5d879cd664e67ee2bbd": {
-      "id": "f9133b19ed01387b0069a91823f6fdeb97e221f9bd67c5d879cd664e67ee2bbd",
+    "en:10336": {
+      "id": "en:10336",
+      "num": 10336,
       "url": "https://warthunder.com/en/news/10336-development-eagles-shadow-new-rendering-part-3-en",
-      "title": "[Development] Eagle’s Shadow: New Rendering! Part 3 - News - War Thunder",
+      "title": "[Development] Eagle’s Shadow: New Rendering! Part 3",
       "date": "17 November 2026",
-      "fingerprint": "c1e48207a1eb9231a34690757c33e7ec53fc2525a53308ce709f8945b95835f1",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "7e225f5253a86ba047cb72f50a351a85a9eadae059f5a62fa98eb55acb859471": {
-      "id": "7e225f5253a86ba047cb72f50a351a85a9eadae059f5a62fa98eb55acb859471",
+    "en:10338": {
+      "id": "en:10338",
+      "num": 10338,
       "url": "https://warthunder.com/en/news/10338-development-pce-842-coastal-defender-en",
-      "title": "[Development] PCE-842: Coastal Defender - News - War Thunder",
+      "title": "[Development] PCE-842: Coastal Defender",
       "date": "18 November 2026",
-      "fingerprint": "d5fd225ba6f2c1d282e318322704420d273f445156e26ff25517673679f9dc75",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "09c5758eea2d9a315fa92df735c35c05cbf452a8ba1ff4033ff9e7362b7c9bb4": {
-      "id": "09c5758eea2d9a315fa92df735c35c05cbf452a8ba1ff4033ff9e7362b7c9bb4",
+    "en:10341": {
+      "id": "en:10341",
+      "num": 10341,
       "url": "https://warthunder.com/en/news/10341-shop-the-nf-5a-returns-for-the-anniversary-of-the-f-5a-21s-victory-in-the-ifa-competition-en",
-      "title": "[Shop] The NF-5A Returns for the Anniversary of the F-5A-21’s Victory in the IFA Competition! - News - War Thunder",
+      "title": "[Shop] The NF-5A Returns for the Anniversary of the F-5A-21’s Victory in the IFA Competition!",
       "date": "20 November 2026",
-      "fingerprint": "53bd1ebb0896ce95bc167f4760a4aae9d6054362881d6d8b7c1f662057528b69",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "243300ce2b3e01dcf7ac57be74412b638e623c32287137f302650951e4d7f191": {
-      "id": "243300ce2b3e01dcf7ac57be74412b638e623c32287137f302650951e4d7f191",
+    "en:10342": {
+      "id": "en:10342",
+      "num": 10342,
       "url": "https://warthunder.com/en/news/10342-steam-awards-labor-of-love-nomination-en",
-      "title": "The Steam Awards: Nominate War Thunder in the “Labor of Love” Category - News - War Thunder",
+      "title": "The Steam Awards: Nominate War Thunder in the “Labor of Love” Category",
       "date": "23 November 2026",
-      "fingerprint": "383ff1d47ac738131bc561cd9916671b5774b91c4727e6a68d8d50c3828bc005",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "c5ad4e81f191449c9b388269ff755f62e99e31560771adadaf3e9027816ef837": {
-      "id": "c5ad4e81f191449c9b388269ff755f62e99e31560771adadaf3e9027816ef837",
+    "en:10318": {
+      "id": "en:10318",
+      "num": 10318,
       "url": "https://warthunder.com/en/news/10318-event-the-great-war-returns-with-new-obtainable-aircraft-to-mark-november-11th-en",
-      "title": "[Event] The Great War Returns With New Obtainable Aircraft to Mark November 11th! - News - War Thunder",
+      "title": "[Event] The Great War Returns With New Obtainable Aircraft to Mark November 11th!",
       "date": "9 November 2026",
-      "fingerprint": "6fff86963b9b84832ee7c03d880173a240704927b84077ade9799d78574717e2",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "ff2b02582239181d91040857d669cb2d7efc71320fb5f5a7c92519a071a419b7": {
-      "id": "ff2b02582239181d91040857d669cb2d7efc71320fb5f5a7c92519a071a419b7",
+    "en:10323": {
+      "id": "en:10323",
+      "num": 10323,
       "url": "https://warthunder.com/en/news/10323-meet-the-eagles-shadow-major-update-en",
-      "title": "Meet the “Eagle's Shadow” Major Update! - News - War Thunder",
+      "title": "Meet the “Eagle's Shadow” Major Update!",
       "date": "11 November 2026",
-      "fingerprint": "d6d5717f29b45f15a3692c16132297ac42fa8586ca59f06782dfa3216f158909",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "c6e1b43c25cab2614d8184be9fc87fcc431d42b90b0b8b02eef470aeace8d90a": {
-      "id": "c6e1b43c25cab2614d8184be9fc87fcc431d42b90b0b8b02eef470aeace8d90a",
+    "en:10335": {
+      "id": "en:10335",
+      "num": 10335,
       "url": "https://warthunder.com/en/news/10335-event-get-pce-842-in-the-coastal-defender-event-en",
-      "title": "[Event] Get PCE-842 in the Coastal Defender Event! - News - War Thunder",
+      "title": "[Event] Get PCE-842 in the Coastal Defender Event!",
       "date": "16 November 2026",
-      "fingerprint": "9f2b6b05c82e71b18cadb03c6969b17cd60c3bbf5bed2dad7a702314321db371",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "9e1bab8343a0c437344a7398bc8ae4e56f90eed298eec16ec1e06e138e4e450b": {
-      "id": "9e1bab8343a0c437344a7398bc8ae4e56f90eed298eec16ec1e06e138e4e450b",
+    "dmm:16102": {
+      "id": "dmm:16102",
+      "num": 16102,
       "url": "https://warthunder.dmm.com/news/detail/16102",
       "title": "アップデート 2.61.0.37",
       "date": "2026-11-24",
-      "fingerprint": "866f65a633ec09bd64d57ac1b821cfd9458c8c49c14c13e356e42e967f45472a",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "ee2e515e31c324e0a45450355c1358013eaea8bad47f4a5c51a3397d1d8d7700": {
-      "id": "ee2e515e31c324e0a45450355c1358013eaea8bad47f4a5c51a3397d1d8d7700",
+    "en:10343": {
+      "id": "en:10343",
+      "num": 10343,
       "url": "https://warthunder.com/en/news/10343-event-pages-of-history-december-operation-little-saturn-en",
-      "title": "[Event] Pages of History (December): Operation Little Saturn - News - War Thunder",
+      "title": "[Event] Pages of History (December): Operation Little Saturn",
       "date": "25 November 2026",
-      "fingerprint": "1cc75c4af517accebd7ba07ad51b44dcae5046b74636f61613be9ef59977dfb3",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "62d02364215bfd0e32ddbfa76c04a18ca61cb99b0ad0f3d2675c66d3bc5e9422": {
-      "id": "62d02364215bfd0e32ddbfa76c04a18ca61cb99b0ad0f3d2675c66d3bc5e9422",
+    "dmm:16104": {
+      "id": "dmm:16104",
+      "num": 16104,
       "url": "https://warthunder.dmm.com/news/detail/16104",
       "title": "アップデート 2.61.0.42",
       "date": "2026-11-26",
-      "fingerprint": "27867aced92da09b63fb39c71bf0dd330dc18a7dc5fd063a648d7571f0383b66",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "0cd88bcc004ba71a566c106bc1e8b6758abe690fb53fa7567ab9bc8cf7a60862": {
-      "id": "0cd88bcc004ba71a566c106bc1e8b6758abe690fb53fa7567ab9bc8cf7a60862",
+    "dmm:16103": {
+      "id": "dmm:16103",
+      "num": 16103,
       "url": "https://warthunder.dmm.com/news/detail/16103",
       "title": "歴史の1ページ（12月）",
       "date": "2026-11-26",
-      "fingerprint": "e6212c0ada002157d6582c71013c6da13a47c36986a2b8d1c8adf7aef92e2d32",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "77d86505d2795288090181904d03b55e00a9d68ca30be24128f6dd86d34a919d": {
-      "id": "77d86505d2795288090181904d03b55e00a9d68ca30be24128f6dd86d34a919d",
+    "en:10344": {
+      "id": "en:10344",
+      "num": 10344,
       "url": "https://warthunder.com/en/news/10344-event-testing-submarines-in-war-thunder-en",
-      "title": "[Event] Testing Submarines in War Thunder! - News - War Thunder",
+      "title": "[Event] Testing Submarines in War Thunder!",
       "date": "26 November 2026",
-      "fingerprint": "2921fc16b40a5dd030660256c887b28bf10ce14171233aa785ded55086d851e8",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "93788b57972198d1fec5089d4a6e6ea0d982f9de9d8bfb19d1524525f3722eed": {
-      "id": "93788b57972198d1fec5089d4a6e6ea0d982f9de9d8bfb19d1524525f3722eed",
+    "dmm:16105": {
+      "id": "dmm:16105",
+      "num": 16105,
       "url": "https://warthunder.dmm.com/news/detail/16105",
       "title": "『War Thunder』：潜水艦テスト",
       "date": "2026-11-27",
-      "fingerprint": "9bac4fa04fdcb66eaa6a263303262a9fc9da177675108a181372df29939b7123",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "04ddf4c2683e5a0d2070be5eadfef970ae4e0ef7b07511f494c200ff84fa6abe": {
-      "id": "04ddf4c2683e5a0d2070be5eadfef970ae4e0ef7b07511f494c200ff84fa6abe",
+    "dmm:16108": {
+      "id": "dmm:16108",
+      "num": 16108,
       "url": "https://warthunder.dmm.com/news/detail/16108",
       "title": "『War Thunder』ブラックフライデーセール（12/1更新）",
       "date": "2026-11-27",
-      "fingerprint": "b8ab56ce423902ff5bb1397fa3c441c5e32b0cdd4a4c77e6c0f65c9149d26be5",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "540b3105a14648e8b9a0c5350e19f07889a811f82107cbbdeac337fb5c5c15b8": {
-      "id": "540b3105a14648e8b9a0c5350e19f07889a811f82107cbbdeac337fb5c5c15b8",
+    "en:10345": {
+      "id": "en:10345",
+      "num": 10345,
       "url": "https://warthunder.com/en/news/10345-shop-its-time-for-black-friday-in-war-thunder-en",
-      "title": "[Shop] It’s Time for Black Friday in War Thunder! - News - War Thunder",
+      "title": "[Shop] It’s Time for Black Friday in War Thunder!",
       "date": "27 November 2026",
-      "fingerprint": "cb5e1e848533cf4783b2667d7f260c262887dbaa3899a5628ac1200879b9aa5b",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "26796115483996e5f5bb289a74537c49d4244f2664da2c857a0e2739a030980c": {
-      "id": "26796115483996e5f5bb289a74537c49d4244f2664da2c857a0e2739a030980c",
+    "en:10347": {
+      "id": "en:10347",
+      "num": 10347,
       "url": "https://warthunder.com/en/news/10347-development-community-update-no14-plans-and-looking-into-2027-en",
-      "title": "[Development] Community Update No.14: Plans and Looking into 2027 - News - War Thunder",
+      "title": "[Development] Community Update No.14: Plans and Looking into 2027",
       "date": "27 November 2026",
-      "fingerprint": "ab48e45eb948280f1b226079a36f716fa0b436766597d3f16e3520f959bfc343",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "6e27c7ec1cbff5f3b29e9d5d34aee3c3a3fde6d14c70b260f1acb48c777352e8": {
-      "id": "6e27c7ec1cbff5f3b29e9d5d34aee3c3a3fde6d14c70b260f1acb48c777352e8",
+    "en:10346": {
+      "id": "en:10346",
+      "num": 10346,
       "url": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en",
-      "title": "[Development] VN20: A Big Plus! - News - War Thunder",
+      "title": "[Development] VN20: A Big Plus!",
       "date": "27 November 2026",
-      "fingerprint": "21f881f75c0c11f2f4d8daa458b369b71f2b20437fe831751b10fd9579888ba1",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "c48b8350cae62e64565022f6abc1173e76ccc3e7cdeadfb9db5e9b89911468c4": {
-      "id": "c48b8350cae62e64565022f6abc1173e76ccc3e7cdeadfb9db5e9b89911468c4",
+    "dmm:16109": {
+      "id": "dmm:16109",
+      "num": 16109,
       "url": "https://warthunder.dmm.com/news/detail/16109",
       "title": "コミュニティアップデートNo.14：今後の計画＆2027年の展望",
       "date": "2026-11-28",
-      "fingerprint": "3036817efa562cfbd78d686336566bb3e50c673a7d3138d8427926ad3929915d",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "8d8c29ff75656bbd85208a4869c4245f777216d99a710bb2b17710706f7fc421": {
-      "id": "8d8c29ff75656bbd85208a4869c4245f777216d99a710bb2b17710706f7fc421",
+    "dmm:16088": {
+      "id": "dmm:16088",
+      "num": 16088,
       "url": "https://warthunder.dmm.com/news/detail/16088",
       "title": "『War Thunder』：新レンダリング PART3",
       "date": "2026-11-18",
-      "fingerprint": "0be0559899c3189af51f98aef8f9d869e3937618ab6bb501d5cdf53d9060d32f",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "74833e24649d915cb6794443a1904b7de6b2563873d0022542eedc0005664669": {
-      "id": "74833e24649d915cb6794443a1904b7de6b2563873d0022542eedc0005664669",
+    "en:10350": {
+      "id": "en:10350",
+      "num": 10350,
       "url": "https://warthunder.com/en/news/10350-event-three-decals-for-st-andrews-day-en",
-      "title": "[Event] Three Decals for St. Andrew’s Day! - News - War Thunder",
+      "title": "[Event] Three Decals for St. Andrew’s Day!",
       "date": "30 November 2026",
-      "fingerprint": "b0df2ada99138425a74824104a7cdcf1dd941a87cfef134338eb39fa633c14ce",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "5445848297774a6a7a5bd2334248d857794a8fc486d43b9aefffdb32d42243b6": {
-      "id": "5445848297774a6a7a5bd2334248d857794a8fc486d43b9aefffdb32d42243b6",
+    "en:10351": {
+      "id": "en:10351",
+      "num": 10351,
       "url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
-      "title": "[Event] Get the T-34-85 (TPO-50) in the Dragon Tank Event! - News - War Thunder",
+      "title": "[Event] Get the T-34-85 (TPO-50) in the Dragon Tank Event!",
       "date": "30 November 2026",
-      "fingerprint": "60cef7c54f12589bb1db86bf05349c298adf39aae57cede8be1aa3559e579f22",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "4e7a793988cb69fa288aeb77a3b8bfaf0415e9a1ca118cfa3bf9d2c6cfe20ac8": {
-      "id": "4e7a793988cb69fa288aeb77a3b8bfaf0415e9a1ca118cfa3bf9d2c6cfe20ac8",
+    "dmm:16114": {
+      "id": "dmm:16114",
+      "num": 16114,
       "url": "https://warthunder.dmm.com/news/detail/16114",
       "title": "聖アンドリューの日：デカール",
       "date": "2026-12-01",
-      "fingerprint": "3977136b544709bc749f90d53e73f43c167f01b752856d2ae7d38de3f9a646da",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "bf164f8b5fe9235b6656db7099e157d1eb1b8189651681f6e3062aa99c0bc547": {
-      "id": "bf164f8b5fe9235b6656db7099e157d1eb1b8189651681f6e3062aa99c0bc547",
+    "dmm:16113": {
+      "id": "dmm:16113",
+      "num": 16113,
       "url": "https://warthunder.dmm.com/news/detail/16113",
       "title": "陸イベント「ドラゴンタンク（Dragon Tank）」：T-34-85 (TPO-50)",
       "date": "2026-12-01",
-      "fingerprint": "f8123fe3c8a75cf87bf7a084da22d46f128f3fdf3687f770ed59ad7a69d9c555",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "0183e1fb6d2e1441dd915ba46f4c547164c510e12557954611eb007d76caf16c": {
-      "id": "0183e1fb6d2e1441dd915ba46f4c547164c510e12557954611eb007d76caf16c",
+    "en:10349": {
+      "id": "en:10349",
+      "num": 10349,
       "url": "https://warthunder.com/en/news/10349-development-uss-juneau-claa-119-anti-air-avenger-en",
-      "title": "[Development] USS Juneau (CLAA-119): Anti-Air Avenger - News - War Thunder",
+      "title": "[Development] USS Juneau (CLAA-119): Anti-Air Avenger",
       "date": "1 December 2026",
-      "fingerprint": "f895da5a4f3d5251dfa757aa9ae3960d8a7727cc430256114c217d5a6e63383b",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "f792897ee8385376f0de7f8106dd931103568764dab7a937ea7d52b987087030": {
-      "id": "f792897ee8385376f0de7f8106dd931103568764dab7a937ea7d52b987087030",
+    "en:10352": {
+      "id": "en:10352",
+      "num": 10352,
       "url": "https://warthunder.com/en/news/10352-development-work-in-progress-leopard-a3a1-en",
-      "title": "[Development] Work-In-Progress: Leopard A3A1 - News - War Thunder",
+      "title": "[Development] Work-In-Progress: Leopard A3A1",
       "date": "1 December 2026",
-      "fingerprint": "c8229e96d42293379eee218a5a2ea33fba3f94d853cb806eb9d2ac5bcf02c6de",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "12dca2a52dcd0ceadaf5a9e1ba749610c4d2a6345fc5b6829ac056d064eca3c1": {
-      "id": "12dca2a52dcd0ceadaf5a9e1ba749610c4d2a6345fc5b6829ac056d064eca3c1",
+    "dmm:16120": {
+      "id": "dmm:16120",
+      "num": 16120,
       "url": "https://warthunder.dmm.com/news/detail/16120",
       "title": "アップデート 2.61.0.55",
       "date": "2026-12-02",
-      "fingerprint": "12628116725f542c71ca42a3adad947b350127a51fce7193e6b58e4f8ab54d58",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "0a06a9e5d3c2501bc5459c7c8e4323b9c4105200d3186f769630c8f914f3a936": {
-      "id": "0a06a9e5d3c2501bc5459c7c8e4323b9c4105200d3186f769630c8f914f3a936",
+    "en:10353": {
+      "id": "en:10353",
+      "num": 10353,
       "url": "https://warthunder.com/en/news/10353-shop-esports-the-2026-season-team-packs-are-here-en",
-      "title": "[Shop] [Esports] The 2026 Season Team Packs Are Here! - News - War Thunder",
+      "title": "[Shop] [Esports] The 2026 Season Team Packs Are Here!",
       "date": "2 December 2026",
-      "fingerprint": "aa617889c9cf87a81c5a7ce4305092e6d1fcd0e066cae5f93a7f08e299a338fb",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "1785b328545c465e75da9f7f1125b2b9dc2fc959645670013f9b9a0a04e26885": {
-      "id": "1785b328545c465e75da9f7f1125b2b9dc2fc959645670013f9b9a0a04e26885",
+    "dmm:16123": {
+      "id": "dmm:16123",
+      "num": 16123,
       "url": "https://warthunder.dmm.com/news/detail/16123",
       "title": "WTCS 2026シーズンチームパック販売",
       "date": "2026-12-03",
-      "fingerprint": "f2603297df80e3102b055d1bda0f3378b8db4440265f3b4b43c0f6fa254f085a",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "5c6372fbe8b4479d79432e33d0ba4a7ce9b2a688d4f4ccd904abd44321ee2fae": {
-      "id": "5c6372fbe8b4479d79432e33d0ba4a7ce9b2a688d4f4ccd904abd44321ee2fae",
+    "dmm:16125": {
+      "id": "dmm:16125",
+      "num": 16125,
       "url": "https://warthunder.dmm.com/news/detail/16125",
       "title": "陸イベント：T-34-85 (TPO-50)",
       "date": "2026-12-03",
-      "fingerprint": "c583b0cf5eb1ef32531205fbcf155d8b2e8b974c5d48e4b8bf06dde0a939d601",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "c3e257466e16fbc88016fc2c30d85d32d599f332bf59c288108633e0988ea1fb": {
-      "id": "c3e257466e16fbc88016fc2c30d85d32d599f332bf59c288108633e0988ea1fb",
+    "dmm:16126": {
+      "id": "dmm:16126",
+      "num": 16126,
       "url": "https://warthunder.dmm.com/news/detail/16126",
       "title": "【事前予約特典付き】ミラージュ2000-9EAD",
       "date": "2026-12-03",
-      "fingerprint": "3fb227af7d613f09fd11c96f92b760c3322163397224d11c9b6c076e5463289e",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "2a57f54eecb6ebe292742c6f801080a2f4ce9cc0ba37be181facd0c15a18270f": {
-      "id": "2a57f54eecb6ebe292742c6f801080a2f4ce9cc0ba37be181facd0c15a18270f",
+    "en:10354": {
+      "id": "en:10354",
+      "num": 10354,
       "url": "https://warthunder.com/en/news/10354-development-dragon-tank-t-34-85-tpo-50-flames-en",
-      "title": "[Development] Dragon Tank: T-34-85 (TPO-50) — Flames! - News - War Thunder",
+      "title": "[Development] Dragon Tank: T-34-85 (TPO-50) — Flames!",
       "date": "2 December 2026",
-      "fingerprint": "ffa472d45b182ea29a7f3d3a74a6c42fd0d45052cc03fe96a11007511f9b0960",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "f7a91cfe652cae6d9434852cb6b73a7680a231d25fe03b202a1d9347099d3159": {
-      "id": "f7a91cfe652cae6d9434852cb6b73a7680a231d25fe03b202a1d9347099d3159",
+    "en:10355": {
+      "id": "en:10355",
+      "num": 10355,
       "url": "https://warthunder.com/en/news/10355-development-pre-order-mirage-2000-9ead-en",
-      "title": "[Development] Pre-Order: Mirage 2000-9EAD - News - War Thunder",
+      "title": "[Development] Pre-Order: Mirage 2000-9EAD",
       "date": "3 December 2026",
-      "fingerprint": "64f2bb4e00ceb7ba3a2396d2592ef948c621a951c31428f0b64f3e22fb11383b",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "d947dd91328a1c6af4cce070c52ab532dfc391a9cd8677d3003b6dc6a034f88e": {
-      "id": "d947dd91328a1c6af4cce070c52ab532dfc391a9cd8677d3003b6dc6a034f88e",
+    "en:10357": {
+      "id": "en:10357",
+      "num": 10357,
       "url": "https://warthunder.com/en/news/10357-development-improvements-to-tank-ammunition-loadouts-before-battle-en",
-      "title": "[Development] Improvements to Tank Ammunition Loadouts Before Battle! - News - War Thunder",
+      "title": "[Development] Improvements to Tank Ammunition Loadouts Before Battle!",
       "date": "3 December 2026",
-      "fingerprint": "04c7ef83aa1d017bf41e2dc7e34b0f40323480d29c567fca1129031f4795f62f",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "43f2402122431a88f2817457b919fc646a56edf76dadd5bb859d55902b58a9bb": {
-      "id": "43f2402122431a88f2817457b919fc646a56edf76dadd5bb859d55902b58a9bb",
+    "en:10356": {
+      "id": "en:10356",
+      "num": 10356,
       "url": "https://warthunder.com/en/news/10356-market-40-new-camouflages-now-available-in-the-wtcs-trophy-vii-en",
-      "title": "[Market] 40 New Camouflages Now Available in the WTCS Trophy VII! - News - War Thunder",
+      "title": "[Market] 40 New Camouflages Now Available in the WTCS Trophy VII!",
       "date": "3 December 2026",
-      "fingerprint": "fc9638db62bc53d07b75a8e158681641a959d86d70320909e4cccdbf701e42f7",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "237dc5cff57e9eabb3fae41c5a78337c097233e33929ee5293a9b6afab4d54b2": {
-      "id": "237dc5cff57e9eabb3fae41c5a78337c097233e33929ee5293a9b6afab4d54b2",
+    "en:10363": {
+      "id": "en:10363",
+      "num": 10363,
       "url": "https://warthunder.com/en/news/10363-video-spectre-35-update-trailer-en",
-      "title": "[Video] \"Spectre 35\" Update Trailer! - News - War Thunder",
+      "title": "[Video] \"Spectre 35\" Update Trailer!",
       "date": "3 December 2026",
-      "fingerprint": "6b3c5290313e691dc53a4c8ca2a4f781e689fa4c89ceafc1845549c1147d2837",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "190615952c1c4dba6f2cf7c65adba8b75dc0af1b01925885a8a52af99c1cb5c2": {
-      "id": "190615952c1c4dba6f2cf7c65adba8b75dc0af1b01925885a8a52af99c1cb5c2",
+    "dmm:16127": {
+      "id": "dmm:16127",
+      "num": 16127,
       "url": "https://warthunder.dmm.com/news/detail/16127",
       "title": "次期大型アップデート「スペクター35（Spectre 35）」：トレイラー",
       "date": "2026-12-04",
-      "fingerprint": "24bf214fd03951a8e8d8f32d82ae7f6c12cfbff7c1dfdf7bd10e91190771840d",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "89595d540b3fff287f9c3a959a9626c2d5703d758ce1a3c87577a7297105dcea": {
-      "id": "89595d540b3fff287f9c3a959a9626c2d5703d758ce1a3c87577a7297105dcea",
+    "dmm:16131": {
+      "id": "dmm:16131",
+      "num": 16131,
       "url": "https://warthunder.dmm.com/news/detail/16131",
       "title": "【開始】Devサーバー開放：大型アップデート「スペクター35（Spectre 35）」※12月5日 10:00更新",
       "date": "2026-12-05",
-      "fingerprint": "74791421e0745668fe696bc744a7a64597b3ad82913fab70313ee017235819c0",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "643d3a8adab0fd5c190929158833adc1cf74bbed52c44c2b52b1d2a873503c23": {
-      "id": "643d3a8adab0fd5c190929158833adc1cf74bbed52c44c2b52b1d2a873503c23",
+    "en:10364": {
+      "id": "en:10364",
+      "num": 10364,
       "url": "https://warthunder.com/en/news/10364-event-submarine-testing-in-naval-enduring-confrontation-en",
-      "title": "[Event] Submarine Testing in Naval Enduring Confrontation! - News - War Thunder",
+      "title": "[Event] Submarine Testing in Naval Enduring Confrontation!",
       "date": "4 December 2026",
-      "fingerprint": "30a48f32a641faf21b3d8df89b02079d560db32bc283192f8eb82777c7d7477f",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "3b2799af3c3e867bcf6c0fbdf6e386f24810f16860314dd476e8fbfc3641732c": {
-      "id": "3b2799af3c3e867bcf6c0fbdf6e386f24810f16860314dd476e8fbfc3641732c",
+    "en:10361": {
+      "id": "en:10361",
+      "num": 10361,
       "url": "https://warthunder.com/en/news/10361-special-85-years-since-the-soviet-counteroffensive-in-the-battle-of-moscow-en",
-      "title": "[Special] 85 Years Since the Soviet Counteroffensive in the Battle of Moscow! - News - War Thunder",
+      "title": "[Special] 85 Years Since the Soviet Counteroffensive in the Battle of Moscow!",
       "date": "4 December 2026",
-      "fingerprint": "402bf07f882d8c8da02d0a24da352fbbc063400a47082f6578f6c4f27e32e08d",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "44f414ed9612afdf25de47ef94997cbc1e2f59d69454652373665f2664dc564c": {
-      "id": "44f414ed9612afdf25de47ef94997cbc1e2f59d69454652373665f2664dc564c",
+    "en:10360": {
+      "id": "en:10360",
+      "num": 10360,
       "url": "https://warthunder.com/en/news/10360-development-f-35a-fifth-generation-en",
-      "title": "[Development] F-35A: Fifth Generation - News - War Thunder",
+      "title": "[Development] F-35A: Fifth Generation",
       "date": "4 December 2026",
-      "fingerprint": "45042701eb8473b91139148a0820b69af628389780576e1c97c2ed87c66d9ada",
       "site": "War Thunder English Official",
-      "language": "ENGLISH"
+      "language": "ENGLISH",
+      "first_seen": null
     },
-    "091eb77dcd6d56d4965e2cd0fb32e0f89de7e8aeb166c7ce402a2c91bc8aa046": {
-      "id": "091eb77dcd6d56d4965e2cd0fb32e0f89de7e8aeb166c7ce402a2c91bc8aa046",
+    "dmm:16132": {
+      "id": "dmm:16132",
+      "num": 16132,
       "url": "https://warthunder.dmm.com/news/detail/16132",
       "title": "モスクワ反攻85周年記念：プレイヤーアイコン",
       "date": "2026-12-05",
-      "fingerprint": "7ef4ccd32aa3311a05b9784fd24a759247d98c8b0a6c3ce193e4cbf0975462f7",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "bf6cca029eb46bf6886d97bf786f19dbcf1b8bc55177b907acbfb8ef63ff45f3": {
-      "id": "bf6cca029eb46bf6886d97bf786f19dbcf1b8bc55177b907acbfb8ef63ff45f3",
+    "dmm:16134": {
+      "id": "dmm:16134",
+      "num": 16134,
       "url": "https://warthunder.dmm.com/news/detail/16134",
       "title": "『War Thunder』：潜水艦テスト（海戦ECモード）",
       "date": "2026-12-05",
-      "fingerprint": "d9653665e7db4987d370c76c198944e9c45d5bd528b8f4dd922f4666b0cbecf6",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     },
-    "d3c847756068998a508a583c566625b1e62199b4cb88a1f24bc0c9ad77f19245": {
-      "id": "d3c847756068998a508a583c566625b1e62199b4cb88a1f24bc0c9ad77f19245",
+    "dmm:16136": {
+      "id": "dmm:16136",
+      "num": 16136,
       "url": "https://warthunder.dmm.com/news/detail/16136",
       "title": "アップデート 2.61.0.63",
       "date": "2026-12-05",
-      "fingerprint": "a9c06abf9747db137ce9ce1e3c9150b6ad211a5c6b71b62146f5a1c243b56c44",
       "site": "War Thunder 日本語公式 (DMM)",
-      "language": "日本語"
+      "language": "日本語",
+      "first_seen": null
     }
   }
 }
