@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-07T11:46:17.098014+00:00",
+  "updated_at": "2026-12-07T16:08:20.374141+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -371,6 +371,26 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-07T11:46:15.854791+00:00"
+    },
+    "en:10366": {
+      "id": "en:10366",
+      "num": 10366,
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "title": "The War Thunder Forum Closure",
+      "date": "7 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-07T16:08:16.641595+00:00"
+    },
+    "en:10367": {
+      "id": "en:10367",
+      "num": 10367,
+      "url": "https://warthunder.com/en/news/10367-development-su-35s-the-threshold-of-generations-en",
+      "title": "[Development] Su-35S: The Threshold of Generations",
+      "date": "7 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-07T16:08:19.139525+00:00"
     }
   }
 }
