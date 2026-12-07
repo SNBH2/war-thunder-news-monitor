@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-07T04:11:34.087798+00:00",
+  "updated_at": "2026-12-07T11:46:17.098014+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -361,6 +361,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-06T08:30:07.989059+00:00"
+    },
+    "en:10365": {
+      "id": "en:10365",
+      "num": 10365,
+      "url": "https://warthunder.com/en/news/10365-shop-the-vijayanta-at-a-discount-for-indian-armed-forces-flag-day-en",
+      "title": "[Shop] The Vijayanta at a Discount for Indian Armed Forces Flag Day!",
+      "date": "7 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-07T11:46:15.854791+00:00"
     }
   }
 }
