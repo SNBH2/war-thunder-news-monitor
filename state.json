@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-07T16:08:20.374141+00:00",
+  "updated_at": "2026-12-08T05:24:08.675053+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -391,6 +391,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-07T16:08:19.139525+00:00"
+    },
+    "dmm:16138": {
+      "id": "dmm:16138",
+      "num": 16138,
+      "url": "https://warthunder.dmm.com/news/detail/16138",
+      "title": "インド軍旗の日：ヴィジャンタ",
+      "date": "2026-12-08 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-08T05:24:03.950564+00:00"
     }
   }
 }
