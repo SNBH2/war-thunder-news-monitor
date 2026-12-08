@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-08T05:24:08.675053+00:00",
+  "updated_at": "2026-12-08T17:07:29.614888+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -401,6 +401,56 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-08T05:24:03.950564+00:00"
+    },
+    "dmm:16140": {
+      "id": "dmm:16140",
+      "num": 16140,
+      "url": "https://warthunder.dmm.com/news/detail/16140",
+      "title": "『War Thunder』フォーラム移行について",
+      "date": "2026-12-08 10:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-08T17:07:17.114345+00:00"
+    },
+    "dmm:16142": {
+      "id": "dmm:16142",
+      "num": 16142,
+      "url": "https://warthunder.dmm.com/news/detail/16142",
+      "title": "【事前予約特典付き】MiG-29M2＆F-4F ファントムII KWS LV WTD61",
+      "date": "2026-12-08 20:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-08T17:07:19.863220+00:00"
+    },
+    "en:10369": {
+      "id": "en:10369",
+      "num": 10369,
+      "url": "https://warthunder.com/en/news/10369-development-c1-ariete-hitfact-mk2-the-condottiero-en",
+      "title": "[Development] C1 Ariete Hitfact Mk.2: The Condottiero",
+      "date": "8 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-08T17:07:23.311230+00:00"
+    },
+    "en:10371": {
+      "id": "en:10371",
+      "num": 10371,
+      "url": "https://warthunder.com/en/news/10371-development-pre-orders-mig-29m2-and-f-4f-phantom-ii-kws-lv-wtd61-en",
+      "title": "[Development] Pre-orders: MiG-29M2 and F-4F Phantom II KWS LV WTD61",
+      "date": "8 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-08T17:07:25.945729+00:00"
+    },
+    "en:10373": {
+      "id": "en:10373",
+      "num": 10373,
+      "url": "https://warthunder.com/en/news/10373-development-nuclear-escalation-coastal-missile-systems-en",
+      "title": "[Development] Nuclear Escalation: Coastal Missile Systems",
+      "date": "8 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-08T17:07:28.384553+00:00"
     }
   }
 }
