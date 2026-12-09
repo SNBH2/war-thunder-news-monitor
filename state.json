@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-09T02:33:08.685788+00:00",
+  "updated_at": "2026-12-09T15:26:52.355332+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -451,6 +451,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-08T17:07:28.384553+00:00"
+    },
+    "en:10375": {
+      "id": "en:10375",
+      "num": 10375,
+      "url": "https://warthunder.com/en/news/10375-development-submarines-in-war-thunder-en",
+      "title": "[Development] Submarines in War Thunder!",
+      "date": "9 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-09T15:26:51.047610+00:00"
     }
   }
 }
