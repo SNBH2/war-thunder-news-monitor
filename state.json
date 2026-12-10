@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-10T05:55:20.512429+00:00",
+  "updated_at": "2026-12-10T10:26:03.388962+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -461,6 +461,26 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-09T15:26:51.047610+00:00"
+    },
+    "dmm:16149": {
+      "id": "dmm:16149",
+      "num": 16149,
+      "url": "https://warthunder.dmm.com/news/detail/16149",
+      "title": "【DMM GAMES】2026冬のDMM GAMES 15th ANNIVERSARY FESTIVAL開催！",
+      "date": "2026-12-10 12:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-10T10:25:58.852562+00:00"
+    },
+    "en:10376": {
+      "id": "en:10376",
+      "num": 10376,
+      "url": "https://warthunder.com/en/news/10376-shop-the-hudson-mkv-is-available-at-a-discount-to-mark-the-anniversary-of-its-first-flight-en",
+      "title": "[Shop] The Hudson Mk.V is Available at a Discount to Mark the Anniversary of its First Flight!",
+      "date": "10 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-10T10:26:02.081273+00:00"
     }
   }
 }
