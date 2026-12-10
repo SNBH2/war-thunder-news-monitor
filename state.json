@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-10T10:26:03.388962+00:00",
+  "updated_at": "2026-12-10T22:28:01.105863+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -481,6 +481,46 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-10T10:26:02.081273+00:00"
+    },
+    "dmm:16150": {
+      "id": "dmm:16150",
+      "num": 16150,
+      "url": "https://warthunder.dmm.com/news/detail/16150",
+      "title": "【事前予約特典付き】VBCI/T40",
+      "date": "2026-12-10 22:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-10T22:27:51.357040+00:00"
+    },
+    "en:10374": {
+      "id": "en:10374",
+      "num": 10374,
+      "url": "https://warthunder.com/en/news/10374-shop-the-ah-64djp-at-returns-for-the-anniversary-of-the-yah-64s-competition-win-en",
+      "title": "[Shop] The AH-64DJP (AT) Returns for the Anniversary of the YAH-64’s Competition Win!",
+      "date": "10 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-10T22:27:54.839689+00:00"
+    },
+    "en:10377": {
+      "id": "en:10377",
+      "num": 10377,
+      "url": "https://warthunder.com/en/news/10377-development-pre-order-vbcit40-en",
+      "title": "[Development] Pre-order: VBCI/T40",
+      "date": "10 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-10T22:27:57.319295+00:00"
+    },
+    "en:10379": {
+      "id": "en:10379",
+      "num": 10379,
+      "url": "https://warthunder.com/en/news/10379-development-new-locations-and-the-exhibition-center-in-the-spectre-35-update-en",
+      "title": "[Development] New Locations and the Exhibition Center in the Spectre 35 Update!",
+      "date": "10 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-10T22:27:59.854115+00:00"
     }
   }
 }
