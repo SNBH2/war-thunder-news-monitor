@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-10T22:28:01.105863+00:00",
+  "updated_at": "2026-12-11T11:46:11.009361+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -521,6 +521,66 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-10T22:27:59.854115+00:00"
+    },
+    "dmm:16146": {
+      "id": "dmm:16146",
+      "num": 16146,
+      "url": "https://warthunder.dmm.com/news/detail/16146",
+      "title": "アップデート 2.61.0.67",
+      "date": "2026-12-10 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-11T11:45:54.210970+00:00"
+    },
+    "dmm:16152": {
+      "id": "dmm:16152",
+      "num": 16152,
+      "url": "https://warthunder.dmm.com/news/detail/16152",
+      "title": "アップデート 2.61.0.69",
+      "date": "2026-12-11 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-11T11:45:56.602099+00:00"
+    },
+    "dmm:16153": {
+      "id": "dmm:16153",
+      "num": 16153,
+      "url": "https://warthunder.dmm.com/news/detail/16153",
+      "title": "ハドソン初飛行記念：ハドソンMk V",
+      "date": "2026-12-11 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-11T11:45:58.966730+00:00"
+    },
+    "dmm:16154": {
+      "id": "dmm:16154",
+      "num": 16154,
+      "url": "https://warthunder.dmm.com/news/detail/16154",
+      "title": "AH-64コンペティション勝利記念：AH-64DJP (AT)",
+      "date": "2026-12-11 10:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-11T11:46:01.363614+00:00"
+    },
+    "dmm:16156": {
+      "id": "dmm:16156",
+      "num": 16156,
+      "url": "https://warthunder.dmm.com/news/detail/16156",
+      "title": "「ゲーム内ブラウザにて発生している決済不具合について」",
+      "date": "2026-12-11 20:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-11T11:46:05.108406+00:00"
+    },
+    "en:10380": {
+      "id": "en:10380",
+      "num": 10380,
+      "url": "https://warthunder.com/en/news/10380-development-work-in-progress-infantry-confrontation-en",
+      "title": "[Development] Work-In-Progress: Infantry Confrontation",
+      "date": "11 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-11T11:46:09.142003+00:00"
     }
   }
 }
