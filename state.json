@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-11T11:46:11.009361+00:00",
+  "updated_at": "2026-12-12T05:46:05.727541+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -581,6 +581,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-11T11:46:09.142003+00:00"
+    },
+    "en:10381": {
+      "id": "en:10381",
+      "num": 10381,
+      "url": "https://warthunder.com/en/news/10381-development-mmpm-missile-payload-en",
+      "title": "[Development] MMPM: Missile Payload",
+      "date": "11 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-12T05:46:04.069960+00:00"
     }
   }
 }
