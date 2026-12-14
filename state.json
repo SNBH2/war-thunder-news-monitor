@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-14T01:20:03.398465+00:00",
+  "updated_at": "2026-12-14T16:19:32.652063+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -591,6 +591,46 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-12T05:46:04.069960+00:00"
+    },
+    "en:10383": {
+      "id": "en:10383",
+      "num": 10383,
+      "url": "https://warthunder.com/en/news/10383-development-j-35-blue-shark-en",
+      "title": "[Development] J-35: Blue Shark",
+      "date": "14 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-14T16:19:23.638802+00:00"
+    },
+    "en:10385": {
+      "id": "en:10385",
+      "num": 10385,
+      "url": "https://warthunder.com/en/news/10385-decals-monthly-decals-for-december-en",
+      "title": "[Decals] Monthly Decals for December!",
+      "date": "14 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-14T16:19:26.189975+00:00"
+    },
+    "en:10386": {
+      "id": "en:10386",
+      "num": 10386,
+      "url": "https://warthunder.com/en/news/10386-shop-the-jh-7a-prototype-is-available-at-a-discount-to-mark-the-anniversary-of-the-jh-7s-first-flight-en",
+      "title": "[Shop] The JH-7A Prototype is Available at a Discount to Mark the Anniversary of the JH-7’s First Flight!",
+      "date": "14 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-14T16:19:28.625673+00:00"
+    },
+    "en:10387": {
+      "id": "en:10387",
+      "num": 10387,
+      "url": "https://warthunder.com/en/news/10387-development-aircraft-and-helicopter-camera-and-interface-improvements-in-the-spectre-35-update-en",
+      "title": "[Development] Aircraft and Helicopter Camera and Interface Improvements in the Spectre 35 Update!",
+      "date": "14 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-14T16:19:31.076171+00:00"
     }
   }
 }
