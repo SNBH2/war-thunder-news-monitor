@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-14T16:19:32.652063+00:00",
+  "updated_at": "2026-12-15T12:59:11.667165+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -631,6 +631,36 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-14T16:19:31.076171+00:00"
+    },
+    "dmm:16128": {
+      "id": "dmm:16128",
+      "num": 16128,
+      "url": "https://warthunder.dmm.com/news/detail/16128",
+      "title": "『War Thunder』：戦闘前の戦車弾薬搭載ロジック改良",
+      "date": "2026-12-04 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-15T12:59:04.196735+00:00"
+    },
+    "dmm:16162": {
+      "id": "dmm:16162",
+      "num": 16162,
+      "url": "https://warthunder.dmm.com/news/detail/16162",
+      "title": "JH-7初飛行記念：JH-7Aプロトタイプ",
+      "date": "2026-12-15 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-15T12:59:06.939691+00:00"
+    },
+    "en:10388": {
+      "id": "en:10388",
+      "num": 10388,
+      "url": "https://warthunder.com/en/news/10388-shop-the-vickers-gbt-155-is-available-at-a-discount-for-golden-eagles-en",
+      "title": "[Shop] The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
+      "date": "15 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-15T12:59:10.413260+00:00"
     }
   }
 }
