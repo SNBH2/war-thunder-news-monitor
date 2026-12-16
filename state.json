@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-15T12:59:11.667165+00:00",
+  "updated_at": "2026-12-16T06:28:38.467530+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -661,6 +661,56 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-15T12:59:10.413260+00:00"
+    },
+    "dmm:16168": {
+      "id": "dmm:16168",
+      "num": 16168,
+      "url": "https://warthunder.dmm.com/news/detail/16168",
+      "title": "12月16日（水）サーバーメンテナンスのお知らせ",
+      "date": "2026-12-16 02:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-16T06:28:25.423687+00:00"
+    },
+    "dmm:16169": {
+      "id": "dmm:16169",
+      "num": 16169,
+      "url": "https://warthunder.dmm.com/news/detail/16169",
+      "title": "AS90改修記念：GBT 155",
+      "date": "2026-12-16 07:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-16T06:28:27.713599+00:00"
+    },
+    "en:10391": {
+      "id": "en:10391",
+      "num": 10391,
+      "url": "https://warthunder.com/en/news/10391-planned-technical-works-on-16122026-en",
+      "title": "Planned Technical Works on 16.12.2026",
+      "date": "15 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-16T06:28:30.800455+00:00"
+    },
+    "en:10392": {
+      "id": "en:10392",
+      "num": 10392,
+      "url": "https://warthunder.com/en/news/10392-development-a-new-category-of-decals-damage-decals-en",
+      "title": "[Development] A New Category of Decals: Damage Decals!",
+      "date": "15 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-16T06:28:33.472851+00:00"
+    },
+    "en:10393": {
+      "id": "en:10393",
+      "num": 10393,
+      "url": "https://warthunder.com/en/news/10393-fair-play-fair-play-december-2026-en",
+      "title": "[Fair Play] Fair Play: December 2026",
+      "date": "15 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-16T06:28:36.596257+00:00"
     }
   }
 }
