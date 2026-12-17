@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-17T03:29:37.819654+00:00",
+  "updated_at": "2026-12-17T10:28:26.306697+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -741,6 +741,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-16T17:31:51.897309+00:00"
+    },
+    "dmm:16173": {
+      "id": "dmm:16173",
+      "num": 16173,
+      "url": "https://warthunder.dmm.com/news/detail/16173",
+      "title": "特別イベント「ニューイヤーアクションムービー（New Year’s Action Movie）」",
+      "date": "2026-12-17 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-17T10:28:24.390787+00:00"
     }
   }
 }
