@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-17T10:28:26.306697+00:00",
+  "updated_at": "2026-12-17T16:53:45.545164+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -751,6 +751,36 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-17T10:28:24.390787+00:00"
+    },
+    "dmm:16175": {
+      "id": "dmm:16175",
+      "num": 16175,
+      "url": "https://warthunder.dmm.com/news/detail/16175",
+      "title": "【期間限定】『War Thunder』ウィンターセール",
+      "date": "2026-12-17 20:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-17T16:53:38.434556+00:00"
+    },
+    "en:10396": {
+      "id": "en:10396",
+      "num": 10396,
+      "url": "https://warthunder.com/en/news/10396-shop-the-in-game-winter-sale-in-war-thunder-en",
+      "title": "[Shop] The In-Game Winter Sale in War Thunder!",
+      "date": "17 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-17T16:53:41.729767+00:00"
+    },
+    "en:10397": {
+      "id": "en:10397",
+      "num": 10397,
+      "url": "https://warthunder.com/en/news/10397-special-the-snowman-for-silver-lions-en",
+      "title": "[Special] The Snowman for Silver Lions!",
+      "date": "17 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-17T16:53:44.295584+00:00"
     }
   }
 }
