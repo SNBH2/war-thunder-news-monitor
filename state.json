@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-18T06:28:29.533035+00:00",
+  "updated_at": "2026-12-18T13:17:14.041540+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -791,6 +791,36 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-18T06:28:27.079436+00:00"
+    },
+    "dmm:16179": {
+      "id": "dmm:16179",
+      "num": 16179,
+      "url": "https://warthunder.dmm.com/news/detail/16179",
+      "title": "特別イベント：スノーマン",
+      "date": "2026-12-18 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-18T13:17:06.539785+00:00"
+    },
+    "en:10398": {
+      "id": "en:10398",
+      "num": 10398,
+      "url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en",
+      "title": "[Special] Festive Gifts and Promotions in War Thunder!",
+      "date": "18 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-18T13:17:09.982974+00:00"
+    },
+    "en:10399": {
+      "id": "en:10399",
+      "num": 10399,
+      "url": "https://warthunder.com/en/news/10399-development-new-years-action-movie-himag-en",
+      "title": "[Development] New Year’s Action Movie: HIMAG",
+      "date": "18 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-18T13:17:12.558436+00:00"
     }
   }
 }
