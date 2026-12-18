@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-18T00:57:50.521969+00:00",
+  "updated_at": "2026-12-18T06:28:29.533035+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -781,6 +781,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-17T16:53:44.295584+00:00"
+    },
+    "dmm:16167": {
+      "id": "dmm:16167",
+      "num": 16167,
+      "url": "https://warthunder.dmm.com/news/detail/16167",
+      "title": "月間デカール（12月）",
+      "date": "2026-12-15 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-18T06:28:27.079436+00:00"
     }
   }
 }
