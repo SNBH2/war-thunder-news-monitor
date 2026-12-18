@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-18T13:17:14.041540+00:00",
+  "updated_at": "2026-12-18T18:21:04.385036+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -821,6 +821,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-18T13:17:12.558436+00:00"
+    },
+    "en:10400": {
+      "id": "en:10400",
+      "num": 10400,
+      "url": "https://warthunder.com/en/news/10400-development-infantry-in-war-thunder-testing-confrontation-in-the-fourth-phase-en",
+      "title": "[Development] Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
+      "date": "18 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-18T18:21:02.767771+00:00"
     }
   }
 }
