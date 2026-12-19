@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-19T01:37:58.974432+00:00",
+  "updated_at": "2026-12-19T07:46:24.969196+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -831,6 +831,26 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-18T18:21:02.767771+00:00"
+    },
+    "dmm:16181": {
+      "id": "dmm:16181",
+      "num": 16181,
+      "url": "https://warthunder.dmm.com/news/detail/16181",
+      "title": "アップデート 2.63.0.15",
+      "date": "2026-12-18 10:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-19T07:46:19.296053+00:00"
+    },
+    "dmm:16182": {
+      "id": "dmm:16182",
+      "num": 16182,
+      "url": "https://warthunder.dmm.com/news/detail/16182",
+      "title": "【期間限定】『War Thunder』でクリスマス＆新年を祝いましょう！",
+      "date": "2026-12-19 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-19T07:46:21.577482+00:00"
     }
   }
 }
