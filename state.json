@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-20T06:09:11.831423+00:00",
+  "updated_at": "2026-12-20T12:49:06.057056+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -851,6 +851,46 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-19T07:46:21.577482+00:00"
+    },
+    "dmm:16184": {
+      "id": "dmm:16184",
+      "num": 16184,
+      "url": "https://warthunder.dmm.com/news/detail/16184",
+      "title": "『War Thunder』：第4次歩兵クローズドベータテスト（CBT）",
+      "date": "2026-12-19 10:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-20T12:48:57.303978+00:00"
+    },
+    "dmm:16186": {
+      "id": "dmm:16186",
+      "num": 16186,
+      "url": "https://warthunder.dmm.com/news/detail/16186",
+      "title": "【結果発表】10万ゴールデンイーグルを狙え！メディアコンテストI",
+      "date": "2026-12-12 00:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-20T12:48:59.669204+00:00"
+    },
+    "dmm:16187": {
+      "id": "dmm:16187",
+      "num": 16187,
+      "url": "https://warthunder.dmm.com/news/detail/16187",
+      "title": "【結果発表】10万ゴールデンイーグルを狙え！メディアコンテストII",
+      "date": "2026-12-12 00:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-20T12:49:01.955914+00:00"
+    },
+    "dmm:16188": {
+      "id": "dmm:16188",
+      "num": 16188,
+      "url": "https://warthunder.dmm.com/news/detail/16188",
+      "title": "【結果発表】10万ゴールデンイーグルを狙え！メディアコンテストIII",
+      "date": "2026-12-12 00:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-20T12:49:04.272473+00:00"
     }
   }
 }
