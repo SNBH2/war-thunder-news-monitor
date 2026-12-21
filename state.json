@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-21T07:09:14.920458+00:00",
+  "updated_at": "2026-12-21T17:10:27.050344+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -891,6 +891,16 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-20T12:49:04.272473+00:00"
+    },
+    "en:10401": {
+      "id": "en:10401",
+      "num": 10401,
+      "url": "https://warthunder.com/en/news/10401-shop-winter-holiday-deals-are-here-with-war-thunder-on-playstation-and-microsoft-store-en",
+      "title": "[Shop] Winter Holiday Deals Are Here with War Thunder on PlayStation and Microsoft Store!",
+      "date": "21 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-21T17:10:25.301775+00:00"
     }
   }
 }
