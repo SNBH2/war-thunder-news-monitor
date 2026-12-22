@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-21T23:47:22.519948+00:00",
+  "updated_at": "2026-12-22T06:34:37.731540+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -901,6 +901,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-21T17:10:25.301775+00:00"
+    },
+    "dmm:16192": {
+      "id": "dmm:16192",
+      "num": 16192,
+      "url": "https://warthunder.dmm.com/news/detail/16192",
+      "title": "【PS】PlayStation®冬ホリデーセール！",
+      "date": "2026-12-22 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-22T06:34:35.792075+00:00"
     }
   }
 }
