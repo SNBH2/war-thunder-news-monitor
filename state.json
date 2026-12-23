@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-23T07:08:02.301079+00:00",
+  "updated_at": "2026-12-23T15:09:25.971614+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -921,6 +921,56 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-22T14:35:22.457445+00:00"
+    },
+    "dmm:16194": {
+      "id": "dmm:16194",
+      "num": 16194,
+      "url": "https://warthunder.dmm.com/news/detail/16194",
+      "title": "アップデート 2.63.0.32",
+      "date": "2026-12-23 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-23T15:09:12.999775+00:00"
+    },
+    "dmm:16195": {
+      "id": "dmm:16195",
+      "num": 16195,
+      "url": "https://warthunder.dmm.com/news/detail/16195",
+      "title": "【年末年始】Gaijinストアウィンターセール",
+      "date": "2026-12-23 20:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-23T15:09:16.289141+00:00"
+    },
+    "en:10403": {
+      "id": "en:10403",
+      "num": 10403,
+      "url": "https://warthunder.com/en/news/10403-shop-the-winter-sale-in-the-gaijin-store-en",
+      "title": "[Shop] The Winter Sale in the Gaijin Store!",
+      "date": "23 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-23T15:09:19.356725+00:00"
+    },
+    "en:10404": {
+      "id": "en:10404",
+      "num": 10404,
+      "url": "https://warthunder.com/en/news/10404-market-40-new-user-created-camouflages-in-the-spectre-35-trophy-en",
+      "title": "[Market] 40 New User-Created Camouflages in the Spectre 35 Trophy!",
+      "date": "23 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-23T15:09:22.493025+00:00"
+    },
+    "en:10405": {
+      "id": "en:10405",
+      "num": 10405,
+      "url": "https://warthunder.com/en/news/10405-special-trade-your-tracks-for-skis-in-the-new-years-aerosledge-event-en",
+      "title": "[Special] Trade Your Tracks for Skis in the New Year’s Aerosledge Event!",
+      "date": "23 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-23T15:09:24.761112+00:00"
     }
   }
 }
