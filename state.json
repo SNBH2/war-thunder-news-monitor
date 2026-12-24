@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-24T07:49:46.471399+00:00",
+  "updated_at": "2026-12-24T15:38:33.991135+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -971,6 +971,36 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-23T15:09:24.761112+00:00"
+    },
+    "dmm:16196": {
+      "id": "dmm:16196",
+      "num": 16196,
+      "url": "https://warthunder.dmm.com/news/detail/16196",
+      "title": "年末年始イベント「エアロスレッジ（Aerosledge）」：NKL-26 アエロサン",
+      "date": "2026-12-24 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-24T15:38:27.474997+00:00"
+    },
+    "en:10406": {
+      "id": "en:10406",
+      "num": 10406,
+      "url": "https://warthunder.com/en/news/10406-shop-the-holiday-box-for-golden-eagles-en",
+      "title": "[Shop] The Holiday Box for Golden Eagles!",
+      "date": "24 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-24T15:38:30.417977+00:00"
+    },
+    "en:10407": {
+      "id": "en:10407",
+      "num": 10407,
+      "url": "https://warthunder.com/en/news/10407-happy-holidays-merry-christmas-and-a-happy-new-year-en",
+      "title": "Happy Holidays, Merry Christmas and a Happy New Year!",
+      "date": "24 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-24T15:38:32.703621+00:00"
     }
   }
 }
