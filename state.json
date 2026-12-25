@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-25T08:53:58.644800+00:00",
+  "updated_at": "2026-12-25T16:28:52.151338+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1011,6 +1011,16 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-25T08:53:56.612251+00:00"
+    },
+    "dmm:16198": {
+      "id": "dmm:16198",
+      "num": 16198,
+      "url": "https://warthunder.dmm.com/news/detail/16198",
+      "title": "ハッピーホリデー＆メリークリスマス＆ハッピーニューイヤー",
+      "date": "2026-12-25 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-25T16:28:49.920055+00:00"
     }
   }
 }
