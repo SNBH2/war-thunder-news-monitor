@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-25T01:43:28.978996+00:00",
+  "updated_at": "2026-12-25T08:53:58.644800+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1001,6 +1001,16 @@
       "site": "War Thunder English Official",
       "language": "ENGLISH",
       "first_seen": "2026-12-24T15:38:32.703621+00:00"
+    },
+    "dmm:16199": {
+      "id": "dmm:16199",
+      "num": 16199,
+      "url": "https://warthunder.dmm.com/news/detail/16199",
+      "title": "【限定特典付き】ゴールデンイーグル専用ホリデーボックス",
+      "date": "2026-12-25 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-25T08:53:56.612251+00:00"
     }
   }
 }
