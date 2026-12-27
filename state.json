@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-27T02:50:12.304990+00:00",
+  "updated_at": "2026-12-27T10:04:30.564915+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1021,6 +1021,36 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-25T16:28:49.920055+00:00"
+    },
+    "dmm:16171": {
+      "id": "dmm:16171",
+      "num": 16171,
+      "url": "https://warthunder.dmm.com/news/detail/16171",
+      "title": "フェアプレイ：2026年12月",
+      "date": "2026-12-16 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-27T10:04:23.820718+00:00"
+    },
+    "dmm:16200": {
+      "id": "dmm:16200",
+      "num": 16200,
+      "url": "https://warthunder.dmm.com/news/detail/16200",
+      "title": "アップデート 2.63.0.42",
+      "date": "2026-12-25 10:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-27T10:04:26.162401+00:00"
+    },
+    "dmm:16203": {
+      "id": "dmm:16203",
+      "num": 16203,
+      "url": "https://warthunder.dmm.com/news/detail/16203",
+      "title": "アップデート 2.63.0.47",
+      "date": "2026-12-26 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-27T10:04:28.554464+00:00"
     }
   }
 }
