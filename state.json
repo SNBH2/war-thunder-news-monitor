@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-30T08:32:59.978324+00:00",
+  "updated_at": "2026-12-30T16:28:45.444579+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1061,6 +1061,26 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-30T08:32:57.923155+00:00"
+    },
+    "dmm:16183": {
+      "id": "dmm:16183",
+      "num": 16183,
+      "url": "https://warthunder.dmm.com/news/detail/16183",
+      "title": "特別イベント：HIMAG",
+      "date": "2026-12-19 09:30",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-30T16:28:41.242258+00:00"
+    },
+    "en:10408": {
+      "id": "en:10408",
+      "num": 10408,
+      "url": "https://warthunder.com/en/news/10408-get-a-festive-loading-screen-en",
+      "title": "Get a Festive Loading Screen!",
+      "date": "30 December 2026",
+      "site": "War Thunder English Official",
+      "language": "ENGLISH",
+      "first_seen": "2026-12-30T16:28:44.226898+00:00"
     }
   }
 }
