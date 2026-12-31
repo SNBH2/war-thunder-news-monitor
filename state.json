@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-31T03:00:11.833680+00:00",
+  "updated_at": "2026-12-31T10:36:27.446079+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1091,6 +1091,16 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-31T03:00:09.128457+00:00"
+    },
+    "dmm:16174": {
+      "id": "dmm:16174",
+      "num": 16174,
+      "url": "https://warthunder.dmm.com/news/detail/16174",
+      "title": "パッチノート - 大型アップデート「スペクター35（Spectre 35）」",
+      "date": "2026-12-17 11:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-31T10:36:25.448034+00:00"
     }
   }
 }
