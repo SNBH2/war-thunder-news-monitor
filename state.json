@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-31T10:36:27.446079+00:00",
+  "updated_at": "2026-12-31T18:09:42.756180+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1101,6 +1101,16 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-31T10:36:25.448034+00:00"
+    },
+    "dmm:16209": {
+      "id": "dmm:16209",
+      "num": 16209,
+      "url": "https://warthunder.dmm.com/news/detail/16209",
+      "title": "DMM GAMES『War Thunder』日本運営チームより新年の挨拶",
+      "date": "2027-01-01 00:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2026-12-31T18:09:40.212132+00:00"
     }
   }
 }
