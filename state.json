@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-31T23:52:01.830581+00:00",
+  "updated_at": "2027-01-01T06:36:41.168519+00:00",
   "items": {
     "dmm:16102": {
       "id": "dmm:16102",
@@ -1111,6 +1111,16 @@
       "site": "War Thunder 日本語公式 (DMM)",
       "language": "日本語",
       "first_seen": "2026-12-31T18:09:40.212132+00:00"
+    },
+    "dmm:16211": {
+      "id": "dmm:16211",
+      "num": 16211,
+      "url": "https://warthunder.dmm.com/news/detail/16211",
+      "title": "アップデート 2.63.0.54",
+      "date": "2027-01-01 09:00",
+      "site": "War Thunder 日本語公式 (DMM)",
+      "language": "日本語",
+      "first_seen": "2027-01-01T06:36:39.080826+00:00"
     }
   }
 }
