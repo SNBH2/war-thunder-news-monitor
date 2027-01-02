@@ -3,6 +3,7 @@
 
 v3 の仕様
 - 通知するのは新着記事だけ（記事更新の通知はしない）。
+- 通知の本文は記事URLだけ。タイトルやサムネイルは Discord のリンクプレビューに任せる。
 - 記事の同一性は URL 文字列ではなく「記事番号」で判定する。
   http/https・末尾スラッシュ・クエリ・英語版スラッグの違いがあっても同じ記事として扱う。
 - 記事ページを取得するのは新着記事だけ（既知の記事は一覧で番号を確認するのみ）。
@@ -396,25 +397,13 @@ def post_to_discord(site: dict, record: dict) -> None:
     if not WEBHOOK:
         raise RuntimeError("DISCORD_WEBHOOK_URLが設定されていません。")
 
-    title = valid_title(record.get("title", "")) or FALLBACK_TITLE
-
-    lines = [f"サイト：{record['site']}"]
-
-    if record.get("date"):
-        lines.append(f"公開日時：{record['date']}")
-
-    lines.append(f"[公式記事を開く]({record['url']})")
-
+    # URLだけを本文に置く。プレビュー（タイトル・サムネイル）は Discord が
+    # 記事ページのOGP情報から自動で作る。URLを <> で囲むとプレビューが
+    # 出なくなるので、そのまま送る。
     payload = {
         "username": "War Thunder News Monitor",
         "allowed_mentions": {"parse": []},
-        "embeds": [{
-            "title": f"{site['flag']} [新着記事] {title}"[:256],
-            "url": record["url"],
-            "description": "\n".join(lines)[:4000],
-            "color": 0x2ECC71,
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-        }],
+        "content": record["url"],
     }
 
     # Discordのレート制限に対応
